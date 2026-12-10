@@ -1,0 +1,402 @@
+{
+ "base3shot/awards": {
+  "present": {
+   "rate": 1.0,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.9428571428571428,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.4444444444444444,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.6363636363636364,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 130.4857142857143
+ },
+ "base3shot/awards2": {
+  "present": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "short": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "amount": {
+   "rate": 0.6153846153846154,
+   "n": 13
+  },
+  "clause": {
+   "rate": 0.625,
+   "n": 8
+  },
+  "cases": 29,
+  "mean_words": 116.86206896551724
+ },
+ "base3shot/test": {
+  "present": {
+   "rate": 0.9523809523809523,
+   "n": 21
+  },
+  "short": {
+   "rate": 0.9523809523809523,
+   "n": 21
+  },
+  "amount": {
+   "rate": 0.07142857142857142,
+   "n": 14
+  },
+  "clause": {
+   "rate": 0.7,
+   "n": 10
+  },
+  "cases": 21,
+  "mean_words": 103.95238095238095
+ },
+ "base/awards": {
+  "present": {
+   "rate": 0.8857142857142857,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.4857142857142857,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.25925925925925924,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.8181818181818182,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 133.05714285714285
+ },
+ "base/awards2": {
+  "present": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "short": {
+   "rate": 0.5517241379310345,
+   "n": 29
+  },
+  "amount": {
+   "rate": 0.5384615384615384,
+   "n": 13
+  },
+  "clause": {
+   "rate": 0.875,
+   "n": 8
+  },
+  "cases": 29,
+  "mean_words": 150.79310344827587
+ },
+ "base/test": {
+  "present": {
+   "rate": 0.73,
+   "n": 200
+  },
+  "short": {
+   "rate": 0.28,
+   "n": 200
+  },
+  "amount": {
+   "rate": 0.04065040650406504,
+   "n": 123
+  },
+  "clause": {
+   "rate": 0.31746031746031744,
+   "n": 63
+  },
+  "cases": 200,
+  "mean_words": 115.295
+ },
+ "base/test_hi": {
+  "present": {
+   "rate": 0.8,
+   "n": 100
+  },
+  "short": {
+   "rate": 0.58,
+   "n": 100
+  },
+  "amount": {
+   "rate": 0.03076923076923077,
+   "n": 65
+  },
+  "clause": {
+   "rate": 0.25,
+   "n": 36
+  },
+  "cases": 100,
+  "mean_words": 109.69
+ },
+ "claimshield/awards": {
+  "present": {
+   "rate": 1.0,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.9428571428571428,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.4444444444444444,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.9090909090909091,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 126.82857142857142
+ },
+ "claimshield/awards2": {
+  "present": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "short": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "amount": {
+   "rate": 0.5384615384615384,
+   "n": 13
+  },
+  "clause": {
+   "rate": 0.875,
+   "n": 8
+  },
+  "cases": 29,
+  "mean_words": 127.58620689655173
+ },
+ "claimshield/test": {
+  "present": {
+   "rate": 1.0,
+   "n": 200
+  },
+  "short": {
+   "rate": 0.97,
+   "n": 200
+  },
+  "amount": {
+   "rate": 0.3983739837398374,
+   "n": 123
+  },
+  "clause": {
+   "rate": 0.9206349206349206,
+   "n": 63
+  },
+  "cases": 200,
+  "mean_words": 114.555
+ },
+ "claimshield/test_hi": {
+  "present": {
+   "rate": 0.97,
+   "n": 100
+  },
+  "short": {
+   "rate": 0.97,
+   "n": 100
+  },
+  "amount": {
+   "rate": 0.24615384615384617,
+   "n": 65
+  },
+  "clause": {
+   "rate": 0.75,
+   "n": 36
+  },
+  "cases": 100,
+  "mean_words": 65.32
+ },
+ "followup/awards": {
+  "present": {
+   "rate": 1.0,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.9714285714285714,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.4074074074074074,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.9090909090909091,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 130.6
+ },
+ "followup/awards2": {
+  "present": {
+   "rate": 1.0,
+   "n": 29
+  },
+  "short": {
+   "rate": 0.9310344827586207,
+   "n": 29
+  },
+  "amount": {
+   "rate": 0.5384615384615384,
+   "n": 13
+  },
+  "clause": {
+   "rate": 0.75,
+   "n": 8
+  },
+  "cases": 29,
+  "mean_words": 125.44827586206897
+ },
+ "followup/test": {
+  "present": {
+   "rate": 0.985,
+   "n": 200
+  },
+  "short": {
+   "rate": 0.97,
+   "n": 200
+  },
+  "amount": {
+   "rate": 0.35772357723577236,
+   "n": 123
+  },
+  "clause": {
+   "rate": 0.9047619047619048,
+   "n": 63
+  },
+  "cases": 200,
+  "mean_words": 113.595
+ },
+ "followup/test_hi": {
+  "present": {
+   "rate": 1.0,
+   "n": 16
+  },
+  "short": {
+   "rate": 1.0,
+   "n": 16
+  },
+  "amount": {
+   "rate": 0.5555555555555556,
+   "n": 9
+  },
+  "clause": {
+   "rate": 0.8333333333333334,
+   "n": 6
+  },
+  "cases": 16,
+  "mean_words": 71.875
+ },
+ "pilot/awards": {
+  "present": {
+   "rate": 1.0,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.9428571428571428,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.37037037037037035,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.2727272727272727,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 100.94285714285714
+ },
+ "reference/awards": {
+  "present": {
+   "rate": 0.9428571428571428,
+   "n": 35
+  },
+  "short": {
+   "rate": 0.8,
+   "n": 35
+  },
+  "amount": {
+   "rate": 0.48148148148148145,
+   "n": 27
+  },
+  "clause": {
+   "rate": 0.8181818181818182,
+   "n": 22
+  },
+  "cases": 35,
+  "mean_words": 126.74285714285715
+ },
+ "reference/awards2": {
+  "present": {
+   "rate": 0.9655172413793104,
+   "n": 29
+  },
+  "short": {
+   "rate": 0.8275862068965517,
+   "n": 29
+  },
+  "amount": {
+   "rate": 0.6153846153846154,
+   "n": 13
+  },
+  "clause": {
+   "rate": 0.875,
+   "n": 8
+  },
+  "cases": 29,
+  "mean_words": 130.10344827586206
+ },
+ "reference/test": {
+  "present": {
+   "rate": 0.525,
+   "n": 200
+  },
+  "short": {
+   "rate": 0.425,
+   "n": 200
+  },
+  "amount": {
+   "rate": 0.25203252032520324,
+   "n": 123
+  },
+  "clause": {
+   "rate": 0.2857142857142857,
+   "n": 63
+  },
+  "cases": 200,
+  "mean_words": 72.905
+ },
+ "reference/test_hi": {
+  "present": {
+   "rate": 0.63,
+   "n": 100
+  },
+  "short": {
+   "rate": 0.56,
+   "n": 100
+  },
+  "amount": {
+   "rate": 0.24615384615384617,
+   "n": 65
+  },
+  "clause": {
+   "rate": 0.3611111111111111,
+   "n": 36
+  },
+  "cases": 100,
+  "mean_words": 75.46
+ }
+}

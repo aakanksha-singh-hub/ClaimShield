@@ -1,0 +1,7 @@
+pilot_upload d41c79aa-fefa-4971-891a-95c49975a38b succeeded {'grade_before': 'B', 'grade_after': 'A', 'score_before': 9.0, 'score_after': 9.0, 'percentile_after': 43.9, 'improvement_percent': 0.0}
+pilot_adapted 38133b89-e4df-41be-a5cb-73c37a388e78 succeeded {'grade_before': 'B', 'grade_after': 'A', 'score_before': 9.0, 'score_after': 9.0, 'percentile_after': 43.9, 'improvement_percent': 0.0}
+train_upload 2f487e92-70dc-4e63-b9a4-ed05be17b286 succeeded {'grade_before': 'A', 'grade_after': 'A', 'score_before': 9.0, 'score_after': 9.1, 'percentile_after': 43.9, 'improvement_percent': 1.1}
+train_adapted ca0d9ae9-5d21-455c-ad82-575cedd4e62b succeeded {'grade_before': 'A', 'grade_after': 'A', 'score_before': 9.0, 'score_after': 9.1, 'percentile_after': 43.9, 'improvement_percent': 1.1}
+invent_reasons 94e52696-aa8e-481e-a142-2f9166421256 succeeded {'grade_before': 'C', 'grade_after': 'C', 'score_before': 6.0, 'score_after': 6.3, 'percentile_after': 7.5, 'improvement_percent': 5.0}
+hi_src_upload b210167b-ab0d-4f26-ab74-8af418916393 None None
+hi_translated 632ace57-d8ab-46ef-8978-113ed0daf12c None None

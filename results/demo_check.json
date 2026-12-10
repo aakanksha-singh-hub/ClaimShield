@@ -1,0 +1,307 @@
+{
+ "recorded": [
+  {
+   "label": "Real award (blind set) AB01: Left eye cataract surgery with intraocular lens",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 2,
+   "letter_chars": 919
+  },
+  {
+   "label": "Real award (blind set) AB02: Right eye cataract surgery (day care)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 880
+  },
+  {
+   "label": "Real award (blind set) AB03: Dermoid cyst / lipoma of forehead",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 835
+  },
+  {
+   "label": "Real award (blind set) AB04: Left eye cataract surgery (day care)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 987
+  },
+  {
+   "label": "Real award (blind set) AB05: Squamous cell carcinoma of cervix",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 685
+  },
+  {
+   "label": "Real award (blind set) AB06: Non-healing wound of right knee with septicaemia",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 825
+  },
+  {
+   "label": "Real award (blind set) AB07: Left ear adhesive otitis",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 3,
+   "letter_chars": 917
+  },
+  {
+   "label": "Real award (blind set) AB08: Right eye cataract surgery (day care)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 699
+  },
+  {
+   "label": "Real award (blind set) AB09: Fracture neck of femur (left)",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 0,
+   "letter_chars": 850
+  },
+  {
+   "label": "Real award (blind set) AB10: Cataract surgery",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 2,
+   "letter_chars": 810
+  },
+  {
+   "label": "Real award (blind set) AB11: Cataract surgery by femtosecond laser",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 887
+  },
+  {
+   "label": "Real award (blind set) AB12: Brain surgery",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 799
+  },
+  {
+   "label": "Real award (blind set) AB13: Capsule endoscopy investigation",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 787
+  },
+  {
+   "label": "Real award (blind set) AB14: Gall bladder stones",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 3,
+   "letter_chars": 802
+  },
+  {
+   "label": "Real award (blind set) AB15: Heart attack",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 832
+  },
+  {
+   "label": "Real award (blind set) AB16: Surgery at a nursing home",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 688
+  },
+  {
+   "label": "Real award (blind set) AB17: Knee replacement",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 0,
+   "letter_chars": 772
+  },
+  {
+   "label": "Real award (blind set) AB18: Cardiovascular disease (heart patient, senior citizen)",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 0,
+   "letter_chars": 710
+  },
+  {
+   "label": "Real award (blind set) AB19: Prolonged hospitalisation (patient died in hospital)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 675
+  },
+  {
+   "label": "Real award (blind set) AB20: Gall bladder surgery",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 890
+  },
+  {
+   "label": "Real award (blind set) AB21: Sudden illness",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 793
+  },
+  {
+   "label": "Real award (blind set) AB22: Hospitalisation (diagnosis not stated)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 729
+  },
+  {
+   "label": "Real award (blind set) AB23: Continuous hospital stay billed as two admissions",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 674
+  },
+  {
+   "label": "Real award (blind set) AB24: Fracture of left knee after a fall at home",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 5,
+   "letter_chars": 992
+  },
+  {
+   "label": "Real award (blind set) AB25: Proliferative diabetic retinopathy with macular oedema ",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 2,
+   "letter_chars": 977
+  },
+  {
+   "label": "Real award (blind set) AB26: Right eye cataract surgery (day care)",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 710
+  },
+  {
+   "label": "Real award (blind set) AB27: Left-sided hemiparesis",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 0,
+   "letter_chars": 742
+  },
+  {
+   "label": "Real award (blind set) AB28: Viral fever",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 0,
+   "letter_chars": 803
+  },
+  {
+   "label": "Real award (blind set) AB29: Tubo-ovarian mass with pus",
+   "audit_ok": true,
+   "ticks": 0,
+   "crosses": 1,
+   "letter_chars": 785
+  },
+  {
+   "label": "Synthetic test case test-00002: Right ureteric calculus",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 1,
+   "letter_chars": 782
+  },
+  {
+   "label": "Synthetic test case test-00006: Uncontrolled type 2 diabetes with ketoacidosis",
+   "audit_ok": true,
+   "ticks": 9,
+   "crosses": 0,
+   "letter_chars": 514
+  },
+  {
+   "label": "Synthetic test case test-00007: Right ureteric calculus",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 0,
+   "letter_chars": 811
+  },
+  {
+   "label": "Synthetic test case test-00008: Acute coronary syndrome",
+   "audit_ok": true,
+   "ticks": 13,
+   "crosses": 2,
+   "letter_chars": 559
+  },
+  {
+   "label": "Synthetic test case test-00012: Senile cataract, right eye",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 1,
+   "letter_chars": 662
+  },
+  {
+   "label": "Synthetic test case test-00018: Hypertensive urgency",
+   "audit_ok": true,
+   "ticks": 8,
+   "crosses": 0,
+   "letter_chars": 803
+  },
+  {
+   "label": "Synthetic test case test-00019: Chronic tonsillitis",
+   "audit_ok": true,
+   "ticks": 2,
+   "crosses": 0,
+   "letter_chars": 905
+  },
+  {
+   "label": "Synthetic test case test-00021: Hypertensive urgency",
+   "audit_ok": true,
+   "ticks": 4,
+   "crosses": 0,
+   "letter_chars": 827
+  },
+  {
+   "label": "Synthetic test case test-00022: Acute coronary syndrome",
+   "audit_ok": true,
+   "ticks": 11,
+   "crosses": 1,
+   "letter_chars": 636
+  },
+  {
+   "label": "Synthetic test case test-00026: Chronic tonsillitis",
+   "audit_ok": true,
+   "ticks": 3,
+   "crosses": 0,
+   "letter_chars": 380
+  },
+  {
+   "label": "Synthetic test case test-00029: Fracture shaft of femur (road traffic accident)",
+   "audit_ok": true,
+   "ticks": 12,
+   "crosses": 1,
+   "letter_chars": 556
+  },
+  {
+   "label": "Synthetic test case test-00030: Fistula in ano",
+   "audit_ok": true,
+   "ticks": 1,
+   "crosses": 0,
+   "letter_chars": 839
+  }
+ ],
+ "live": {
+  "label": "Synthetic test case test-00002: Right ureteric calculus",
+  "seconds": 53.0,
+  "audit_ok": true,
+  "ticks": 2,
+  "crosses": 1,
+  "letter_chars": 788,
+  "failed": false,
+  "audit_head": "<table><tr><th>Line</th><th>Deducted</th><th>ClaimShield</th><th>Recoverable</th><th>Clause</th><th>rule engine (exact)</th></tr><tr><td>D1</td><td>Rs 2,350</td><td style='color:#2e7d32;font-weight:600'>valid</td><td>Rs 0</td><td>Mediclaim Insurance Policy (Individual) (The Oriental Insurance Co.) A"
+ },
+ "summary": {
+  "examples": 41,
+  "render_failures": 0,
+  "ticks": 79,
+  "crosses": 41
+ }
+}

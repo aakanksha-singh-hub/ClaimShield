@@ -1,0 +1,4445 @@
+{
+ "metrics": {
+  "base3shot/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.30198412698412697,
+    "verdict_accuracy": 0.3541666666666667,
+    "rupee_accuracy": 0.5789473684210527,
+    "citation_accuracy": 0.851063829787234,
+    "deduction_fully_correct": 0.2916666666666667,
+    "total_recoverable_mae": 23537.572727272727,
+    "total_recoverable_exact": 0.09090909090909091,
+    "case_fully_correct": 0.05714285714285714
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.18155374053030304,
+     0.4003440712784435
+    ],
+    "rupee_accuracy": [
+     0.4777777777777778,
+     0.6700053191489362
+    ],
+    "citation_accuracy": [
+     0.6938775510204082,
+     0.976757399577167
+    ],
+    "deduction_fully_correct": [
+     0.1723242274966413,
+     0.4
+    ],
+    "total_recoverable_mae": [
+     16371.02070683112,
+     31548.918198529413
+    ],
+    "total_recoverable_exact": [
+     0.0,
+     0.20588235294117646
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.0
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.5652173913043478,
+     "rupee_acc": 0.6956521739130435,
+     "fully_correct": 0.5217391304347826
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.15789473684210525,
+     "rupee_acc": 0.6842105263157895,
+     "fully_correct": 0.15789473684210525
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.2727272727272727,
+     "rupee_acc": 0.45454545454545453,
+     "fully_correct": 0.2727272727272727
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.13333333333333333,
+     "rupee_acc": 0.42857142857142855,
+     "fully_correct": 0.0
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.5833333333333334,
+     "fully_correct": 0.25
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.3541666666666667,
+     "rupee_acc": 0.5789473684210527,
+     "fully_correct": 0.2916666666666667
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.3541666666666667,
+     "rupee_acc": 0.5789473684210527,
+     "fully_correct": 0.2916666666666667
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.38095238095238093,
+     "rupee_acc": 0.47619047619047616,
+     "fully_correct": 0.2857142857142857
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.3469387755102041,
+     "rupee_acc": 0.7142857142857143,
+     "fully_correct": 0.32653061224489793
+    }
+   }
+  },
+  "base3shot/awards2": {
+   "summary": {
+    "cases": 29,
+    "deductions": 45,
+    "json_valid_rate": 0.9310344827586207,
+    "verdict_macro_f1": 0.2624758753791012,
+    "verdict_accuracy": 0.26666666666666666,
+    "rupee_accuracy": 0.35294117647058826,
+    "citation_accuracy": 0.6470588235294118,
+    "deduction_fully_correct": 0.26666666666666666,
+    "total_recoverable_mae": 41200.88888888889,
+    "total_recoverable_exact": 0.1111111111111111,
+    "case_fully_correct": 0.20689655172413793
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.15000000000000002,
+     0.3650567150635207
+    ],
+    "rupee_accuracy": [
+     0.20573529411764707,
+     0.5161568409343715
+    ],
+    "citation_accuracy": [
+     0.3125,
+     0.9230769230769231
+    ],
+    "deduction_fully_correct": [
+     0.15384615384615385,
+     0.3800238095238095
+    ],
+    "total_recoverable_mae": [
+     21861.99188596491,
+     62524.65982456139
+    ],
+    "total_recoverable_exact": [
+     0.0,
+     0.2668181818181817
+    ],
+    "json_valid_rate": [
+     0.8275862068965517,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:non_payable": {
+     "n": 6,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:other": {
+     "n": 20,
+     "verdict_acc": 0.3,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.3
+    },
+    "award:proportionate": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.25
+    },
+    "award:reasonable_customary": {
+     "n": 9,
+     "verdict_acc": 0.1111111111111111,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.1111111111111111
+    },
+    "award:room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": NaN,
+     "fully_correct": 0.0
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.25
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 45,
+     "verdict_acc": 0.26666666666666666,
+     "rupee_acc": 0.35294117647058826,
+     "fully_correct": 0.26666666666666666
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 45,
+     "verdict_acc": 0.26666666666666666,
+     "rupee_acc": 0.35294117647058826,
+     "fully_correct": 0.26666666666666666
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 22,
+     "verdict_acc": 0.3181818181818182,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.3181818181818182
+    },
+    "partially_valid": {
+     "n": 11,
+     "verdict_acc": 0.09090909090909091,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.09090909090909091
+    },
+    "valid": {
+     "n": 12,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.5833333333333334,
+     "fully_correct": 0.3333333333333333
+    }
+   }
+  },
+  "base3shot/awards3": {
+   "summary": {
+    "cases": 43,
+    "deductions": 91,
+    "json_valid_rate": 0.9534883720930233,
+    "verdict_macro_f1": 0.3251602902839428,
+    "verdict_accuracy": 0.42857142857142855,
+    "rupee_accuracy": 0.4880952380952381,
+    "citation_accuracy": 0.7916666666666666,
+    "deduction_fully_correct": 0.34065934065934067,
+    "total_recoverable_mae": 50315.61538461538,
+    "total_recoverable_exact": 0.10256410256410256,
+    "case_fully_correct": 0.16279069767441862
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.22419355611450473,
+     0.40426365065209374
+    ],
+    "rupee_accuracy": [
+     0.35709586466165416,
+     0.5959595959595959
+    ],
+    "citation_accuracy": [
+     0.6399090909090909,
+     0.9285714285714286
+    ],
+    "deduction_fully_correct": [
+     0.2190311986863711,
+     0.43880612244897954
+    ],
+    "total_recoverable_mae": [
+     29347.567165379663,
+     75923.95
+    ],
+    "total_recoverable_exact": [
+     0.024375725900116146,
+     0.21052631578947367
+    ],
+    "json_valid_rate": [
+     0.8837209302325582,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:non_payable": {
+     "n": 30,
+     "verdict_acc": 0.4666666666666667,
+     "rupee_acc": 0.5517241379310345,
+     "fully_correct": 0.4666666666666667
+    },
+    "award:other": {
+     "n": 11,
+     "verdict_acc": 0.2727272727272727,
+     "rupee_acc": 0.2727272727272727,
+     "fully_correct": 0.18181818181818182
+    },
+    "award:pre_post_hospitalisation": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:prop_on_diagnostics": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:proportionate": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:reasonable_customary": {
+     "n": 27,
+     "verdict_acc": 0.2962962962962963,
+     "rupee_acc": 0.43478260869565216,
+     "fully_correct": 0.1111111111111111
+    },
+    "award:room_cap": {
+     "n": 7,
+     "verdict_acc": 0.5714285714285714,
+     "rupee_acc": 0.8,
+     "fully_correct": 0.5714285714285714
+    },
+    "award:sublimit": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:waiting_period": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 91,
+     "verdict_acc": 0.42857142857142855,
+     "rupee_acc": 0.4880952380952381,
+     "fully_correct": 0.34065934065934067
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 91,
+     "verdict_acc": 0.42857142857142855,
+     "rupee_acc": 0.4880952380952381,
+     "fully_correct": 0.34065934065934067
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 39,
+     "verdict_acc": 0.5128205128205128,
+     "rupee_acc": 0.5945945945945946,
+     "fully_correct": 0.3333333333333333
+    },
+    "partially_valid": {
+     "n": 12,
+     "verdict_acc": 0.16666666666666666,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.08333333333333333
+    },
+    "valid": {
+     "n": 40,
+     "verdict_acc": 0.425,
+     "rupee_acc": 0.46153846153846156,
+     "fully_correct": 0.425
+    }
+   }
+  },
+  "base3shot/test": {
+   "summary": {
+    "cases": 200,
+    "deductions": 1130,
+    "json_valid_rate": 0.815,
+    "verdict_macro_f1": 0.2305995292329729,
+    "verdict_accuracy": 0.4079646017699115,
+    "rupee_accuracy": 0.4026548672566372,
+    "citation_accuracy": 0.6982300884955752,
+    "deduction_fully_correct": 0.40176991150442476,
+    "total_recoverable_mae": 68025.15085,
+    "total_recoverable_exact": 0.065,
+    "case_fully_correct": 0.11
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.2113593391394778,
+     0.3327174885724038
+    ],
+    "rupee_accuracy": [
+     0.35804112117827697,
+     0.4506137956620248
+    ],
+    "citation_accuracy": [
+     0.6309328705360338,
+     0.7618638575190823
+    ],
+    "deduction_fully_correct": [
+     0.35694963706870836,
+     0.4496734190446326
+    ],
+    "total_recoverable_mae": [
+     58306.82159625,
+     77215.47980749999
+    ],
+    "total_recoverable_exact": [
+     0.03487500000000001,
+     0.1
+    ],
+    "json_valid_rate": [
+     0.76,
+     0.865
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 41,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "copay_not_applicable": {
+     "n": 14,
+     "verdict_acc": 0.2857142857142857,
+     "rupee_acc": 0.14285714285714285,
+     "fully_correct": 0.14285714285714285
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 33,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "correct_deduction": {
+     "n": 879,
+     "verdict_acc": 0.40159271899886234,
+     "rupee_acc": 0.40159271899886234,
+     "fully_correct": 0.4004550625711035
+    },
+    "db_unknown": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "double_deduction": {
+     "n": 21,
+     "verdict_acc": 0.6190476190476191,
+     "rupee_acc": 0.5714285714285714,
+     "fully_correct": 0.5714285714285714
+    },
+    "non_payable_misclassified": {
+     "n": 42,
+     "verdict_acc": 0.40476190476190477,
+     "rupee_acc": 0.40476190476190477,
+     "fully_correct": 0.40476190476190477
+    },
+    "prop_on_consumables": {
+     "n": 15,
+     "verdict_acc": 0.7333333333333333,
+     "rupee_acc": 0.7333333333333333,
+     "fully_correct": 0.7333333333333333
+    },
+    "prop_on_diagnostics": {
+     "n": 12,
+     "verdict_acc": 0.9166666666666666,
+     "rupee_acc": 0.9166666666666666,
+     "fully_correct": 0.9166666666666666
+    },
+    "prop_on_icu": {
+     "n": 5,
+     "verdict_acc": 0.8,
+     "rupee_acc": 0.6,
+     "fully_correct": 0.6
+    },
+    "prop_on_implants": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_pharmacy": {
+     "n": 39,
+     "verdict_acc": 0.7948717948717948,
+     "rupee_acc": 0.7948717948717948,
+     "fully_correct": 0.7948717948717948
+    },
+    "prop_without_differential_billing": {
+     "n": 6,
+     "verdict_acc": 0.8333333333333334,
+     "rupee_acc": 0.8333333333333334,
+     "fully_correct": 0.8333333333333334
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 8,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "wrong_sublimit": {
+     "n": 4,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 582,
+     "verdict_acc": 0.3900343642611684,
+     "rupee_acc": 0.3848797250859107,
+     "fully_correct": 0.3848797250859107
+    },
+    "True": {
+     "n": 548,
+     "verdict_acc": 0.42700729927007297,
+     "rupee_acc": 0.4215328467153285,
+     "fully_correct": 0.4197080291970803
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 1130,
+     "verdict_acc": 0.4079646017699115,
+     "rupee_acc": 0.4026548672566372,
+     "fully_correct": 0.40176991150442476
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "invalid": {
+     "n": 164,
+     "verdict_acc": 0.6463414634146342,
+     "rupee_acc": 0.6219512195121951,
+     "fully_correct": 0.6219512195121951
+    },
+    "partially_valid": {
+     "n": 86,
+     "verdict_acc": 0.023255813953488372,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 879,
+     "verdict_acc": 0.40159271899886234,
+     "rupee_acc": 0.40159271899886234,
+     "fully_correct": 0.4004550625711035
+    }
+   }
+  },
+  "base/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 0.8857142857142857,
+    "verdict_macro_f1": 0.2195450582547357,
+    "verdict_accuracy": 0.2916666666666667,
+    "rupee_accuracy": 0.4,
+    "citation_accuracy": 0.7872340425531915,
+    "deduction_fully_correct": 0.23958333333333334,
+    "total_recoverable_mae": 43515.30303030303,
+    "total_recoverable_exact": 0.12121212121212122,
+    "case_fully_correct": 0.02857142857142857
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.13465726557700636,
+     0.2986247121218446
+    ],
+    "rupee_accuracy": [
+     0.24992977528089888,
+     0.5445769576957696
+    ],
+    "citation_accuracy": [
+     0.5999122807017544,
+     0.946015246015246
+    ],
+    "deduction_fully_correct": [
+     0.12985867074102367,
+     0.34865825688073393
+    ],
+    "total_recoverable_mae": [
+     21671.363245356795,
+     79073.61116727939
+    ],
+    "total_recoverable_exact": [
+     0.029411764705882353,
+     0.24242424242424243
+    ],
+    "json_valid_rate": [
+     0.7714285714285715,
+     0.9714285714285714
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.391304347826087,
+     "rupee_acc": 0.4782608695652174,
+     "fully_correct": 0.391304347826087
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.2631578947368421,
+     "rupee_acc": 0.3684210526315789,
+     "fully_correct": 0.21052631578947367
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.0
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.18181818181818182,
+     "rupee_acc": 0.18181818181818182,
+     "fully_correct": 0.09090909090909091
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.42857142857142855,
+     "fully_correct": 0.13333333333333333
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.16666666666666666
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.0
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.2916666666666667,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.23958333333333334
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.2916666666666667,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.23958333333333334
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.38095238095238093,
+     "rupee_acc": 0.47619047619047616,
+     "fully_correct": 0.30952380952380953
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.22448979591836735,
+     "rupee_acc": 0.3673469387755102,
+     "fully_correct": 0.20408163265306123
+    }
+   }
+  },
+  "base/awards2": {
+   "summary": {
+    "cases": 29,
+    "deductions": 45,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.2907754010695187,
+    "verdict_accuracy": 0.37777777777777777,
+    "rupee_accuracy": 0.4411764705882353,
+    "citation_accuracy": 0.8235294117647058,
+    "deduction_fully_correct": 0.3111111111111111,
+    "total_recoverable_mae": 52125.5,
+    "total_recoverable_exact": 0.16666666666666666,
+    "case_fully_correct": 0.20689655172413793
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.15255434782608698,
+     0.3807667406650278
+    ],
+    "rupee_accuracy": [
+     0.24,
+     0.6001162790697673
+    ],
+    "citation_accuracy": [
+     0.5625,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.16666666666666666,
+     0.4444444444444444
+    ],
+    "total_recoverable_mae": [
+     27698.049166666668,
+     78268.08253968254
+    ],
+    "total_recoverable_exact": [
+     0.0,
+     0.3751488095238094
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:non_payable": {
+     "n": 6,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:other": {
+     "n": 20,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.3
+    },
+    "award:proportionate": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.25
+    },
+    "award:reasonable_customary": {
+     "n": 9,
+     "verdict_acc": 0.2222222222222222,
+     "rupee_acc": 0.42857142857142855,
+     "fully_correct": 0.2222222222222222
+    },
+    "award:room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": NaN,
+     "fully_correct": 0.0
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 45,
+     "verdict_acc": 0.37777777777777777,
+     "rupee_acc": 0.4411764705882353,
+     "fully_correct": 0.3111111111111111
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 45,
+     "verdict_acc": 0.37777777777777777,
+     "rupee_acc": 0.4411764705882353,
+     "fully_correct": 0.3111111111111111
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 22,
+     "verdict_acc": 0.5454545454545454,
+     "rupee_acc": 0.45,
+     "fully_correct": 0.4090909090909091
+    },
+    "partially_valid": {
+     "n": 11,
+     "verdict_acc": 0.09090909090909091,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.09090909090909091
+    },
+    "valid": {
+     "n": 12,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.3333333333333333
+    }
+   }
+  },
+  "base/awards3": {
+   "summary": {
+    "cases": 43,
+    "deductions": 91,
+    "json_valid_rate": 0.9767441860465116,
+    "verdict_macro_f1": 0.3167892156862745,
+    "verdict_accuracy": 0.4725274725274725,
+    "rupee_accuracy": 0.34523809523809523,
+    "citation_accuracy": 0.7916666666666666,
+    "deduction_fully_correct": 0.2857142857142857,
+    "total_recoverable_mae": 49128.776923076926,
+    "total_recoverable_exact": 0.20512820512820512,
+    "case_fully_correct": 0.16279069767441862
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.23131151535343605,
+     0.39956682604735877
+    ],
+    "rupee_accuracy": [
+     0.21535714285714286,
+     0.47624223602484467
+    ],
+    "citation_accuracy": [
+     0.6470588235294118,
+     0.9333333333333333
+    ],
+    "deduction_fully_correct": [
+     0.15908189033189032,
+     0.4167338709677419
+    ],
+    "total_recoverable_mae": [
+     32036.904237197727,
+     68848.26395699613
+    ],
+    "total_recoverable_exact": [
+     0.0975609756097561,
+     0.35
+    ],
+    "json_valid_rate": [
+     0.9302325581395349,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:non_payable": {
+     "n": 30,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.4827586206896552,
+     "fully_correct": 0.36666666666666664
+    },
+    "award:other": {
+     "n": 11,
+     "verdict_acc": 0.2727272727272727,
+     "rupee_acc": 0.2727272727272727,
+     "fully_correct": 0.18181818181818182
+    },
+    "award:pre_post_hospitalisation": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    },
+    "award:prop_on_diagnostics": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:proportionate": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:reasonable_customary": {
+     "n": 27,
+     "verdict_acc": 0.6296296296296297,
+     "rupee_acc": 0.34782608695652173,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:room_cap": {
+     "n": 7,
+     "verdict_acc": 0.42857142857142855,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.2857142857142857
+    },
+    "award:sublimit": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:waiting_period": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 91,
+     "verdict_acc": 0.4725274725274725,
+     "rupee_acc": 0.34523809523809523,
+     "fully_correct": 0.2857142857142857
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 91,
+     "verdict_acc": 0.4725274725274725,
+     "rupee_acc": 0.34523809523809523,
+     "fully_correct": 0.2857142857142857
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 39,
+     "verdict_acc": 0.7692307692307693,
+     "rupee_acc": 0.5405405405405406,
+     "fully_correct": 0.5128205128205128
+    },
+    "partially_valid": {
+     "n": 12,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.16666666666666666
+    },
+    "valid": {
+     "n": 40,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.20512820512820512,
+     "fully_correct": 0.1
+    }
+   }
+  },
+  "base/test": {
+   "summary": {
+    "cases": 200,
+    "deductions": 1130,
+    "json_valid_rate": 0.685,
+    "verdict_macro_f1": 0.1680001531161536,
+    "verdict_accuracy": 0.215929203539823,
+    "rupee_accuracy": 0.1752212389380531,
+    "citation_accuracy": 0.4663716814159292,
+    "deduction_fully_correct": 0.16283185840707964,
+    "total_recoverable_mae": 59993.63217499999,
+    "total_recoverable_exact": 0.045,
+    "case_fully_correct": 0.03
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.1402310518941342,
+     0.21755995837454414
+    ],
+    "rupee_accuracy": [
+     0.14272388429043092,
+     0.21245748299319728
+    ],
+    "citation_accuracy": [
+     0.3917898163755426,
+     0.5441386415825055
+    ],
+    "deduction_fully_correct": [
+     0.1319670137293498,
+     0.19785704635025517
+    ],
+    "total_recoverable_mae": [
+     51452.28129625,
+     69293.03938374999
+    ],
+    "total_recoverable_exact": [
+     0.02,
+     0.075
+    ],
+    "json_valid_rate": [
+     0.62,
+     0.75
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 41,
+     "verdict_acc": 0.04878048780487805,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "copay_not_applicable": {
+     "n": 14,
+     "verdict_acc": 0.14285714285714285,
+     "rupee_acc": 0.07142857142857142,
+     "fully_correct": 0.0
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 33,
+     "verdict_acc": 0.09090909090909091,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "correct_deduction": {
+     "n": 879,
+     "verdict_acc": 0.18885096700796358,
+     "rupee_acc": 0.1820250284414107,
+     "fully_correct": 0.17064846416382254
+    },
+    "db_unknown": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "double_deduction": {
+     "n": 21,
+     "verdict_acc": 0.42857142857142855,
+     "rupee_acc": 0.38095238095238093,
+     "fully_correct": 0.3333333333333333
+    },
+    "non_payable_misclassified": {
+     "n": 42,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.2857142857142857,
+     "fully_correct": 0.2857142857142857
+    },
+    "prop_on_consumables": {
+     "n": 15,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.2
+    },
+    "prop_on_diagnostics": {
+     "n": 12,
+     "verdict_acc": 0.5833333333333334,
+     "rupee_acc": 0.16666666666666666,
+     "fully_correct": 0.08333333333333333
+    },
+    "prop_on_icu": {
+     "n": 5,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.2
+    },
+    "prop_on_implants": {
+     "n": 5,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "prop_on_pharmacy": {
+     "n": 39,
+     "verdict_acc": 0.358974358974359,
+     "rupee_acc": 0.1282051282051282,
+     "fully_correct": 0.10256410256410256
+    },
+    "prop_without_differential_billing": {
+     "n": 6,
+     "verdict_acc": 1.0,
+     "rupee_acc": 0.16666666666666666,
+     "fully_correct": 0.16666666666666666
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 8,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "wrong_sublimit": {
+     "n": 4,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 582,
+     "verdict_acc": 0.218213058419244,
+     "rupee_acc": 0.16838487972508592,
+     "fully_correct": 0.15979381443298968
+    },
+    "True": {
+     "n": 548,
+     "verdict_acc": 0.21350364963503649,
+     "rupee_acc": 0.18248175182481752,
+     "fully_correct": 0.16605839416058393
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 1130,
+     "verdict_acc": 0.215929203539823,
+     "rupee_acc": 0.1752212389380531,
+     "fully_correct": 0.16283185840707964
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "invalid": {
+     "n": 164,
+     "verdict_acc": 0.4329268292682927,
+     "rupee_acc": 0.23170731707317074,
+     "fully_correct": 0.2073170731707317
+    },
+    "partially_valid": {
+     "n": 86,
+     "verdict_acc": 0.08139534883720931,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 879,
+     "verdict_acc": 0.18885096700796358,
+     "rupee_acc": 0.1820250284414107,
+     "fully_correct": 0.17064846416382254
+    }
+   }
+  },
+  "base/test_hi": {
+   "summary": {
+    "cases": 100,
+    "deductions": 525,
+    "json_valid_rate": 0.78,
+    "verdict_macro_f1": 0.3466390293315549,
+    "verdict_accuracy": 0.3047619047619048,
+    "rupee_accuracy": 0.21714285714285714,
+    "citation_accuracy": 0.6095238095238096,
+    "deduction_fully_correct": 0.20761904761904762,
+    "total_recoverable_mae": 60426.503725,
+    "total_recoverable_exact": 0.06,
+    "case_fully_correct": 0.02
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.18710352568299007,
+     0.4362217865159899
+    ],
+    "rupee_accuracy": [
+     0.1581190476190476,
+     0.28400251530739584
+    ],
+    "citation_accuracy": [
+     0.5047898504940248,
+     0.7125812529726697
+    ],
+    "deduction_fully_correct": [
+     0.15144818012031547,
+     0.2754263735771551
+    ],
+    "total_recoverable_mae": [
+     47239.77498250001,
+     75216.45869062499
+    ],
+    "total_recoverable_exact": [
+     0.02,
+     0.11
+    ],
+    "json_valid_rate": [
+     0.7,
+     0.86
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 24,
+     "verdict_acc": 0.041666666666666664,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "copay_not_applicable": {
+     "n": 8,
+     "verdict_acc": 0.125,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.0
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 15,
+     "verdict_acc": 0.13333333333333333,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "correct_deduction": {
+     "n": 370,
+     "verdict_acc": 0.26756756756756755,
+     "rupee_acc": 0.25675675675675674,
+     "fully_correct": 0.25135135135135134
+    },
+    "db_unknown": {
+     "n": 10,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "double_deduction": {
+     "n": 8,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    },
+    "non_payable_misclassified": {
+     "n": 21,
+     "verdict_acc": 0.2857142857142857,
+     "rupee_acc": 0.19047619047619047,
+     "fully_correct": 0.19047619047619047
+    },
+    "prop_on_consumables": {
+     "n": 16,
+     "verdict_acc": 0.8125,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.125
+    },
+    "prop_on_diagnostics": {
+     "n": 8,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.125
+    },
+    "prop_on_icu": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_implants": {
+     "n": 3,
+     "verdict_acc": 1.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "prop_on_pharmacy": {
+     "n": 17,
+     "verdict_acc": 0.5294117647058824,
+     "rupee_acc": 0.11764705882352941,
+     "fully_correct": 0.058823529411764705
+    },
+    "prop_without_differential_billing": {
+     "n": 8,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 6,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "wrong_sublimit": {
+     "n": 5,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 315,
+     "verdict_acc": 0.2761904761904762,
+     "rupee_acc": 0.20952380952380953,
+     "fully_correct": 0.2
+    },
+    "True": {
+     "n": 210,
+     "verdict_acc": 0.3476190476190476,
+     "rupee_acc": 0.22857142857142856,
+     "fully_correct": 0.21904761904761905
+    }
+   },
+   "by_language": {
+    "hi": {
+     "n": 525,
+     "verdict_acc": 0.3047619047619048,
+     "rupee_acc": 0.21714285714285714,
+     "fully_correct": 0.20761904761904762
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 10,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "invalid": {
+     "n": 95,
+     "verdict_acc": 0.5473684210526316,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.16842105263157894
+    },
+    "partially_valid": {
+     "n": 50,
+     "verdict_acc": 0.08,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 370,
+     "verdict_acc": 0.26756756756756755,
+     "rupee_acc": 0.25675675675675674,
+     "fully_correct": 0.25135135135135134
+    }
+   }
+  },
+  "claimshield/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.2743758434547908,
+    "verdict_accuracy": 0.5,
+    "rupee_accuracy": 0.5789473684210527,
+    "citation_accuracy": 0.8723404255319149,
+    "deduction_fully_correct": 0.5,
+    "total_recoverable_mae": 12679.787878787878,
+    "total_recoverable_exact": 0.21212121212121213,
+    "case_fully_correct": 0.17142857142857143
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.21029710012316688,
+     0.32568327945256415
+    ],
+    "rupee_accuracy": [
+     0.47190481238075044,
+     0.6759818007662834
+    ],
+    "citation_accuracy": [
+     0.7142857142857143,
+     0.9777777777777777
+    ],
+    "deduction_fully_correct": [
+     0.3912778366914104,
+     0.590364314400459
+    ],
+    "total_recoverable_mae": [
+     7997.762760910816,
+     17296.62560267857
+    ],
+    "total_recoverable_exact": [
+     0.08571428571428572,
+     0.3550586510263928
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.6956521739130435,
+     "rupee_acc": 0.8260869565217391,
+     "fully_correct": 0.6956521739130435
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.47368421052631576,
+     "rupee_acc": 0.6842105263157895,
+     "fully_correct": 0.47368421052631576
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.45454545454545453,
+     "rupee_acc": 0.45454545454545453,
+     "fully_correct": 0.45454545454545453
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.06666666666666667,
+     "rupee_acc": 0.07142857142857142,
+     "fully_correct": 0.06666666666666667
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5789473684210527,
+     "fully_correct": 0.5
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5789473684210527,
+     "fully_correct": 0.5
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.2619047619047619,
+     "rupee_acc": 0.2619047619047619,
+     "fully_correct": 0.2619047619047619
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.7551020408163265,
+     "rupee_acc": 0.8979591836734694,
+     "fully_correct": 0.7551020408163265
+    }
+   }
+  },
+  "claimshield/awards2": {
+   "summary": {
+    "cases": 29,
+    "deductions": 45,
+    "json_valid_rate": 0.9655172413793104,
+    "verdict_macro_f1": 0.29166666666666663,
+    "verdict_accuracy": 0.3333333333333333,
+    "rupee_accuracy": 0.38235294117647056,
+    "citation_accuracy": 0.8823529411764706,
+    "deduction_fully_correct": 0.3111111111111111,
+    "total_recoverable_mae": 14444.555555555555,
+    "total_recoverable_exact": 0.2777777777777778,
+    "case_fully_correct": 0.27586206896551724
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.18845559845559845,
+     0.378643088493632
+    ],
+    "rupee_accuracy": [
+     0.2222222222222222,
+     0.5384615384615384
+    ],
+    "citation_accuracy": [
+     0.6666666666666666,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.19148936170212766,
+     0.4358974358974359
+    ],
+    "total_recoverable_mae": [
+     6868.191084558824,
+     25031.145
+    ],
+    "total_recoverable_exact": [
+     0.07142857142857142,
+     0.5
+    ],
+    "json_valid_rate": [
+     0.896551724137931,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:non_payable": {
+     "n": 6,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:other": {
+     "n": 20,
+     "verdict_acc": 0.3,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.25
+    },
+    "award:proportionate": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.25
+    },
+    "award:reasonable_customary": {
+     "n": 9,
+     "verdict_acc": 0.1111111111111111,
+     "rupee_acc": 0.14285714285714285,
+     "fully_correct": 0.1111111111111111
+    },
+    "award:room_cap": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": NaN,
+     "fully_correct": 1.0
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 45,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.38235294117647056,
+     "fully_correct": 0.3111111111111111
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 45,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.38235294117647056,
+     "fully_correct": 0.3111111111111111
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 22,
+     "verdict_acc": 0.18181818181818182,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.18181818181818182
+    },
+    "partially_valid": {
+     "n": 11,
+     "verdict_acc": 0.36363636363636365,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.2727272727272727
+    },
+    "valid": {
+     "n": 12,
+     "verdict_acc": 0.5833333333333334,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.5833333333333334
+    }
+   }
+  },
+  "claimshield/awards3": {
+   "summary": {
+    "cases": 43,
+    "deductions": 91,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.3968768758754085,
+    "verdict_accuracy": 0.5604395604395604,
+    "rupee_accuracy": 0.5357142857142857,
+    "citation_accuracy": 0.875,
+    "deduction_fully_correct": 0.4835164835164835,
+    "total_recoverable_mae": 16767.82051282051,
+    "total_recoverable_exact": 0.3333333333333333,
+    "case_fully_correct": 0.3023255813953488
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.2948046729122039,
+     0.48551595184134916
+    ],
+    "rupee_accuracy": [
+     0.4175595238095238,
+     0.6494845360824743
+    ],
+    "citation_accuracy": [
+     0.6969367588932807,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.3711253330244411,
+     0.6038002130249543
+    ],
+    "total_recoverable_mae": [
+     9577.56287144703,
+     24927.959222560974
+    ],
+    "total_recoverable_exact": [
+     0.19987804878048782,
+     0.4865038115038115
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:non_payable": {
+     "n": 30,
+     "verdict_acc": 0.5666666666666667,
+     "rupee_acc": 0.5172413793103449,
+     "fully_correct": 0.4666666666666667
+    },
+    "award:other": {
+     "n": 11,
+     "verdict_acc": 0.8181818181818182,
+     "rupee_acc": 0.6363636363636364,
+     "fully_correct": 0.6363636363636364
+    },
+    "award:pre_post_hospitalisation": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.75
+    },
+    "award:prop_on_diagnostics": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:proportionate": {
+     "n": 3,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:reasonable_customary": {
+     "n": 27,
+     "verdict_acc": 0.2222222222222222,
+     "rupee_acc": 0.17391304347826086,
+     "fully_correct": 0.14814814814814814
+    },
+    "award:room_cap": {
+     "n": 7,
+     "verdict_acc": 0.8571428571428571,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.8571428571428571
+    },
+    "award:sublimit": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:waiting_period": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 91,
+     "verdict_acc": 0.5604395604395604,
+     "rupee_acc": 0.5357142857142857,
+     "fully_correct": 0.4835164835164835
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 91,
+     "verdict_acc": 0.5604395604395604,
+     "rupee_acc": 0.5357142857142857,
+     "fully_correct": 0.4835164835164835
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 39,
+     "verdict_acc": 0.1282051282051282,
+     "rupee_acc": 0.16216216216216217,
+     "fully_correct": 0.1282051282051282
+    },
+    "partially_valid": {
+     "n": 12,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.08333333333333333
+    },
+    "valid": {
+     "n": 40,
+     "verdict_acc": 0.95,
+     "rupee_acc": 0.9743589743589743,
+     "fully_correct": 0.95
+    }
+   }
+  },
+  "claimshield/test": {
+   "summary": {
+    "cases": 200,
+    "deductions": 1130,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.8960275917197277,
+    "verdict_accuracy": 0.9504424778761061,
+    "rupee_accuracy": 0.9371681415929204,
+    "citation_accuracy": 0.8504424778761062,
+    "deduction_fully_correct": 0.9371681415929204,
+    "total_recoverable_mae": 3235.55,
+    "total_recoverable_exact": 0.625,
+    "case_fully_correct": 0.69
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.8362802640903042,
+     0.9179116844089822
+    ],
+    "rupee_accuracy": [
+     0.9238835939595726,
+     0.9500458428862113
+    ],
+    "citation_accuracy": [
+     0.8061301295395484,
+     0.8969797345981475
+    ],
+    "deduction_fully_correct": [
+     0.9238835939595726,
+     0.9500458428862113
+    ],
+    "total_recoverable_mae": [
+     1410.49675,
+     5617.4839999999995
+    ],
+    "total_recoverable_exact": [
+     0.56,
+     0.695
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 41,
+     "verdict_acc": 0.5853658536585366,
+     "rupee_acc": 0.5853658536585366,
+     "fully_correct": 0.5853658536585366
+    },
+    "copay_not_applicable": {
+     "n": 14,
+     "verdict_acc": 0.2857142857142857,
+     "rupee_acc": 0.2857142857142857,
+     "fully_correct": 0.2857142857142857
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 33,
+     "verdict_acc": 0.42424242424242425,
+     "rupee_acc": 0.06060606060606061,
+     "fully_correct": 0.06060606060606061
+    },
+    "correct_deduction": {
+     "n": 879,
+     "verdict_acc": 0.9943117178612059,
+     "rupee_acc": 0.9943117178612059,
+     "fully_correct": 0.9943117178612059
+    },
+    "db_unknown": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "double_deduction": {
+     "n": 21,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "non_payable_misclassified": {
+     "n": 42,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_consumables": {
+     "n": 15,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_diagnostics": {
+     "n": 12,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_icu": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_implants": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_pharmacy": {
+     "n": 39,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_without_differential_billing": {
+     "n": 6,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 8,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.125
+    },
+    "wrong_sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 582,
+     "verdict_acc": 0.9604810996563574,
+     "rupee_acc": 0.9450171821305842,
+     "fully_correct": 0.9450171821305842
+    },
+    "True": {
+     "n": 548,
+     "verdict_acc": 0.9397810218978102,
+     "rupee_acc": 0.9288321167883211,
+     "fully_correct": 0.9288321167883211
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 1130,
+     "verdict_acc": 0.9504424778761061,
+     "rupee_acc": 0.9371681415929204,
+     "fully_correct": 0.9371681415929204
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "invalid": {
+     "n": 164,
+     "verdict_acc": 0.9390243902439024,
+     "rupee_acc": 0.9390243902439024,
+     "fully_correct": 0.9390243902439024
+    },
+    "partially_valid": {
+     "n": 86,
+     "verdict_acc": 0.5232558139534884,
+     "rupee_acc": 0.3488372093023256,
+     "fully_correct": 0.3488372093023256
+    },
+    "valid": {
+     "n": 879,
+     "verdict_acc": 0.9943117178612059,
+     "rupee_acc": 0.9943117178612059,
+     "fully_correct": 0.9943117178612059
+    }
+   }
+  },
+  "claimshield/test_hi": {
+   "summary": {
+    "cases": 100,
+    "deductions": 525,
+    "json_valid_rate": 0.98,
+    "verdict_macro_f1": 0.8600462288473845,
+    "verdict_accuracy": 0.8819047619047619,
+    "rupee_accuracy": 0.8685714285714285,
+    "citation_accuracy": 0.8114285714285714,
+    "deduction_fully_correct": 0.8685714285714285,
+    "total_recoverable_mae": 6076.42,
+    "total_recoverable_exact": 0.51,
+    "case_fully_correct": 0.63
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.7941143619932278,
+     0.9069530657910939
+    ],
+    "rupee_accuracy": [
+     0.796489039912005,
+     0.9311670058063044
+    ],
+    "citation_accuracy": [
+     0.7302149683193576,
+     0.896761976599365
+    ],
+    "deduction_fully_correct": [
+     0.796489039912005,
+     0.9311670058063044
+    ],
+    "total_recoverable_mae": [
+     2477.399,
+     10526.082499999997
+    ],
+    "total_recoverable_exact": [
+     0.41,
+     0.6
+    ],
+    "json_valid_rate": [
+     0.95,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 24,
+     "verdict_acc": 0.5416666666666666,
+     "rupee_acc": 0.5416666666666666,
+     "fully_correct": 0.5416666666666666
+    },
+    "copay_not_applicable": {
+     "n": 8,
+     "verdict_acc": 0.625,
+     "rupee_acc": 0.625,
+     "fully_correct": 0.625
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 15,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.06666666666666667,
+     "fully_correct": 0.06666666666666667
+    },
+    "correct_deduction": {
+     "n": 370,
+     "verdict_acc": 0.918918918918919,
+     "rupee_acc": 0.918918918918919,
+     "fully_correct": 0.918918918918919
+    },
+    "db_unknown": {
+     "n": 10,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "double_deduction": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "non_payable_misclassified": {
+     "n": 21,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_consumables": {
+     "n": 16,
+     "verdict_acc": 0.9375,
+     "rupee_acc": 0.9375,
+     "fully_correct": 0.9375
+    },
+    "prop_on_diagnostics": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_icu": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_implants": {
+     "n": 3,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_pharmacy": {
+     "n": 17,
+     "verdict_acc": 0.9411764705882353,
+     "rupee_acc": 0.9411764705882353,
+     "fully_correct": 0.9411764705882353
+    },
+    "prop_without_differential_billing": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 6,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.16666666666666666,
+     "fully_correct": 0.16666666666666666
+    },
+    "wrong_sublimit": {
+     "n": 5,
+     "verdict_acc": 0.6,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.2
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 315,
+     "verdict_acc": 0.8857142857142857,
+     "rupee_acc": 0.873015873015873,
+     "fully_correct": 0.873015873015873
+    },
+    "True": {
+     "n": 210,
+     "verdict_acc": 0.8761904761904762,
+     "rupee_acc": 0.861904761904762,
+     "fully_correct": 0.861904761904762
+    }
+   },
+   "by_language": {
+    "hi": {
+     "n": 525,
+     "verdict_acc": 0.8819047619047619,
+     "rupee_acc": 0.8685714285714285,
+     "fully_correct": 0.8685714285714285
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 10,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "invalid": {
+     "n": 95,
+     "verdict_acc": 0.9473684210526315,
+     "rupee_acc": 0.9473684210526315,
+     "fully_correct": 0.9473684210526315
+    },
+    "partially_valid": {
+     "n": 50,
+     "verdict_acc": 0.46,
+     "rupee_acc": 0.32,
+     "fully_correct": 0.32
+    },
+    "valid": {
+     "n": 370,
+     "verdict_acc": 0.918918918918919,
+     "rupee_acc": 0.918918918918919,
+     "fully_correct": 0.918918918918919
+    }
+   }
+  },
+  "followup/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.32309382086167804,
+    "verdict_accuracy": 0.4895833333333333,
+    "rupee_accuracy": 0.5157894736842106,
+    "citation_accuracy": 0.9574468085106383,
+    "deduction_fully_correct": 0.4791666666666667,
+    "total_recoverable_mae": 12085.09090909091,
+    "total_recoverable_exact": 0.2727272727272727,
+    "case_fully_correct": 0.2857142857142857
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.217725947718775,
+     0.4177851761476035
+    ],
+    "rupee_accuracy": [
+     0.38829986760812,
+     0.6300727848101265
+    ],
+    "citation_accuracy": [
+     0.8856644518272425,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.34782608695652173,
+     0.6078644501278772
+    ],
+    "total_recoverable_mae": [
+     7405.75987215909,
+     17037.53544117647
+    ],
+    "total_recoverable_exact": [
+     0.12121212121212122,
+     0.41195445920303586
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.7391304347826086,
+     "rupee_acc": 0.8260869565217391,
+     "fully_correct": 0.7391304347826086
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.5263157894736842,
+     "rupee_acc": 0.5789473684210527,
+     "fully_correct": 0.5263157894736842
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.5454545454545454,
+     "rupee_acc": 0.45454545454545453,
+     "fully_correct": 0.45454545454545453
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.13333333333333333,
+     "rupee_acc": 0.07142857142857142,
+     "fully_correct": 0.13333333333333333
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.4166666666666667,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.4895833333333333,
+     "rupee_acc": 0.5157894736842106,
+     "fully_correct": 0.4791666666666667
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.4895833333333333,
+     "rupee_acc": 0.5157894736842106,
+     "fully_correct": 0.4791666666666667
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.2
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.6326530612244898,
+     "rupee_acc": 0.7142857142857143,
+     "fully_correct": 0.6326530612244898
+    }
+   }
+  },
+  "followup/awards2": {
+   "summary": {
+    "cases": 29,
+    "deductions": 45,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.3046034946236559,
+    "verdict_accuracy": 0.37777777777777777,
+    "rupee_accuracy": 0.3235294117647059,
+    "citation_accuracy": 0.8235294117647058,
+    "deduction_fully_correct": 0.35555555555555557,
+    "total_recoverable_mae": 18609.722222222223,
+    "total_recoverable_exact": 0.2777777777777778,
+    "case_fully_correct": 0.3793103448275862
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.18822771505208657,
+     0.42884177347970454
+    ],
+    "rupee_accuracy": [
+     0.13789184952978056,
+     0.5
+    ],
+    "citation_accuracy": [
+     0.5714285714285714,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.2173411371237458,
+     0.5002551020408161
+    ],
+    "total_recoverable_mae": [
+     8305.4328125,
+     33134.4447368421
+    ],
+    "total_recoverable_exact": [
+     0.06666666666666667,
+     0.5
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:non_payable": {
+     "n": 6,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:other": {
+     "n": 20,
+     "verdict_acc": 0.45,
+     "rupee_acc": 0.26666666666666666,
+     "fully_correct": 0.4
+    },
+    "award:proportionate": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.25
+    },
+    "award:reasonable_customary": {
+     "n": 9,
+     "verdict_acc": 0.1111111111111111,
+     "rupee_acc": 0.2857142857142857,
+     "fully_correct": 0.1111111111111111
+    },
+    "award:room_cap": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": NaN,
+     "fully_correct": 1.0
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 45,
+     "verdict_acc": 0.37777777777777777,
+     "rupee_acc": 0.3235294117647059,
+     "fully_correct": 0.35555555555555557
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 45,
+     "verdict_acc": 0.37777777777777777,
+     "rupee_acc": 0.3235294117647059,
+     "fully_correct": 0.35555555555555557
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 22,
+     "verdict_acc": 0.22727272727272727,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.22727272727272727
+    },
+    "partially_valid": {
+     "n": 11,
+     "verdict_acc": 0.6363636363636364,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.5454545454545454
+    },
+    "valid": {
+     "n": 12,
+     "verdict_acc": 0.4166666666666667,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.4166666666666667
+    }
+   }
+  },
+  "followup/awards3": {
+   "summary": {
+    "cases": 43,
+    "deductions": 91,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.4242062918533507,
+    "verdict_accuracy": 0.6043956043956044,
+    "rupee_accuracy": 0.5357142857142857,
+    "citation_accuracy": 0.9166666666666666,
+    "deduction_fully_correct": 0.5164835164835165,
+    "total_recoverable_mae": 14950.076923076924,
+    "total_recoverable_exact": 0.28205128205128205,
+    "case_fully_correct": 0.2558139534883721
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.32792899481672827,
+     0.51046672339836
+    ],
+    "rupee_accuracy": [
+     0.4,
+     0.6504065040650406
+    ],
+    "citation_accuracy": [
+     0.7391304347826086,
+     1.0
+    ],
+    "deduction_fully_correct": [
+     0.37703853523525654,
+     0.6296783625730994
+    ],
+    "total_recoverable_mae": [
+     9405.429047619049,
+     20560.001219512196
+    ],
+    "total_recoverable_exact": [
+     0.14704088952654232,
+     0.42857142857142855
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:non_payable": {
+     "n": 30,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.5517241379310345,
+     "fully_correct": 0.5666666666666667
+    },
+    "award:other": {
+     "n": 11,
+     "verdict_acc": 0.7272727272727273,
+     "rupee_acc": 0.5454545454545454,
+     "fully_correct": 0.5454545454545454
+    },
+    "award:pre_post_hospitalisation": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:prop_on_diagnostics": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:proportionate": {
+     "n": 3,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:reasonable_customary": {
+     "n": 27,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.30434782608695654,
+     "fully_correct": 0.25925925925925924
+    },
+    "award:room_cap": {
+     "n": 7,
+     "verdict_acc": 0.8571428571428571,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.8571428571428571
+    },
+    "award:sublimit": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:waiting_period": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 91,
+     "verdict_acc": 0.6043956043956044,
+     "rupee_acc": 0.5357142857142857,
+     "fully_correct": 0.5164835164835165
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 91,
+     "verdict_acc": 0.6043956043956044,
+     "rupee_acc": 0.5357142857142857,
+     "fully_correct": 0.5164835164835165
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 39,
+     "verdict_acc": 0.2564102564102564,
+     "rupee_acc": 0.2702702702702703,
+     "fully_correct": 0.2564102564102564
+    },
+    "partially_valid": {
+     "n": 12,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.08333333333333333
+    },
+    "valid": {
+     "n": 40,
+     "verdict_acc": 0.9,
+     "rupee_acc": 0.8974358974358975,
+     "fully_correct": 0.9
+    }
+   }
+  },
+  "followup/test": {
+   "summary": {
+    "cases": 200,
+    "deductions": 1130,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.8896905916818749,
+    "verdict_accuracy": 0.9460176991150443,
+    "rupee_accuracy": 0.9318584070796461,
+    "citation_accuracy": 0.8442477876106195,
+    "deduction_fully_correct": 0.9318584070796461,
+    "total_recoverable_mae": 2981.915,
+    "total_recoverable_exact": 0.615,
+    "case_fully_correct": 0.67
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.8271519052650118,
+     0.9118711395516109
+    ],
+    "rupee_accuracy": [
+     0.9178454432453096,
+     0.9448223457786974
+    ],
+    "citation_accuracy": [
+     0.7966549295774648,
+     0.8941831204026326
+    ],
+    "deduction_fully_correct": [
+     0.9178454432453096,
+     0.9448223457786974
+    ],
+    "total_recoverable_mae": [
+     1474.71225,
+     5004.232499999999
+    ],
+    "total_recoverable_exact": [
+     0.55,
+     0.685
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 41,
+     "verdict_acc": 0.6341463414634146,
+     "rupee_acc": 0.6097560975609756,
+     "fully_correct": 0.6097560975609756
+    },
+    "copay_not_applicable": {
+     "n": 14,
+     "verdict_acc": 0.2857142857142857,
+     "rupee_acc": 0.2857142857142857,
+     "fully_correct": 0.2857142857142857
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 33,
+     "verdict_acc": 0.36363636363636365,
+     "rupee_acc": 0.06060606060606061,
+     "fully_correct": 0.06060606060606061
+    },
+    "correct_deduction": {
+     "n": 879,
+     "verdict_acc": 0.9886234357224118,
+     "rupee_acc": 0.9886234357224118,
+     "fully_correct": 0.9886234357224118
+    },
+    "db_unknown": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "double_deduction": {
+     "n": 21,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "non_payable_misclassified": {
+     "n": 42,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_consumables": {
+     "n": 15,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_diagnostics": {
+     "n": 12,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_icu": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_implants": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_pharmacy": {
+     "n": 39,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_without_differential_billing": {
+     "n": 6,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 8,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.125
+    },
+    "wrong_sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 582,
+     "verdict_acc": 0.9587628865979382,
+     "rupee_acc": 0.9432989690721649,
+     "fully_correct": 0.9432989690721649
+    },
+    "True": {
+     "n": 548,
+     "verdict_acc": 0.9324817518248175,
+     "rupee_acc": 0.9197080291970803,
+     "fully_correct": 0.9197080291970803
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 1130,
+     "verdict_acc": 0.9460176991150443,
+     "rupee_acc": 0.9318584070796461,
+     "fully_correct": 0.9318584070796461
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "invalid": {
+     "n": 164,
+     "verdict_acc": 0.9390243902439024,
+     "rupee_acc": 0.9390243902439024,
+     "fully_correct": 0.9390243902439024
+    },
+    "partially_valid": {
+     "n": 86,
+     "verdict_acc": 0.5232558139534884,
+     "rupee_acc": 0.3372093023255814,
+     "fully_correct": 0.3372093023255814
+    },
+    "valid": {
+     "n": 879,
+     "verdict_acc": 0.9886234357224118,
+     "rupee_acc": 0.9886234357224118,
+     "fully_correct": 0.9886234357224118
+    }
+   }
+  },
+  "followup/test_hi": {
+   "summary": {
+    "cases": 100,
+    "deductions": 525,
+    "json_valid_rate": 0.98,
+    "verdict_macro_f1": 0.8817933509044473,
+    "verdict_accuracy": 0.8876190476190476,
+    "rupee_accuracy": 0.8704761904761905,
+    "citation_accuracy": 0.820952380952381,
+    "deduction_fully_correct": 0.8704761904761905,
+    "total_recoverable_mae": 4103.45,
+    "total_recoverable_exact": 0.55,
+    "case_fully_correct": 0.64
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.8371736694193144,
+     0.9175025272203665
+    ],
+    "rupee_accuracy": [
+     0.8023228947255298,
+     0.9340498489573659
+    ],
+    "citation_accuracy": [
+     0.7390363559797866,
+     0.9028956569243375
+    ],
+    "deduction_fully_correct": [
+     0.8023228947255298,
+     0.9340498489573659
+    ],
+    "total_recoverable_mae": [
+     1619.98375,
+     7462.155999999999
+    ],
+    "total_recoverable_exact": [
+     0.45,
+     0.64
+    ],
+    "json_valid_rate": [
+     0.95,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 24,
+     "verdict_acc": 0.5833333333333334,
+     "rupee_acc": 0.5416666666666666,
+     "fully_correct": 0.5416666666666666
+    },
+    "copay_not_applicable": {
+     "n": 8,
+     "verdict_acc": 0.625,
+     "rupee_acc": 0.625,
+     "fully_correct": 0.625
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 15,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "correct_deduction": {
+     "n": 370,
+     "verdict_acc": 0.918918918918919,
+     "rupee_acc": 0.918918918918919,
+     "fully_correct": 0.918918918918919
+    },
+    "db_unknown": {
+     "n": 10,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "double_deduction": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "non_payable_misclassified": {
+     "n": 21,
+     "verdict_acc": 0.9523809523809523,
+     "rupee_acc": 0.9523809523809523,
+     "fully_correct": 0.9523809523809523
+    },
+    "prop_on_consumables": {
+     "n": 16,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_diagnostics": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_icu": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_implants": {
+     "n": 3,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "prop_on_pharmacy": {
+     "n": 17,
+     "verdict_acc": 0.9411764705882353,
+     "rupee_acc": 0.9411764705882353,
+     "fully_correct": 0.9411764705882353
+    },
+    "prop_without_differential_billing": {
+     "n": 8,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 6,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.16666666666666666,
+     "fully_correct": 0.16666666666666666
+    },
+    "wrong_sublimit": {
+     "n": 5,
+     "verdict_acc": 0.6,
+     "rupee_acc": 0.6,
+     "fully_correct": 0.6
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 315,
+     "verdict_acc": 0.8984126984126984,
+     "rupee_acc": 0.8793650793650793,
+     "fully_correct": 0.8793650793650793
+    },
+    "True": {
+     "n": 210,
+     "verdict_acc": 0.8714285714285714,
+     "rupee_acc": 0.8571428571428571,
+     "fully_correct": 0.8571428571428571
+    }
+   },
+   "by_language": {
+    "hi": {
+     "n": 525,
+     "verdict_acc": 0.8876190476190476,
+     "rupee_acc": 0.8704761904761905,
+     "fully_correct": 0.8704761904761905
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 10,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "invalid": {
+     "n": 95,
+     "verdict_acc": 0.9473684210526315,
+     "rupee_acc": 0.9473684210526315,
+     "fully_correct": 0.9473684210526315
+    },
+    "partially_valid": {
+     "n": 50,
+     "verdict_acc": 0.52,
+     "rupee_acc": 0.34,
+     "fully_correct": 0.34
+    },
+    "valid": {
+     "n": 370,
+     "verdict_acc": 0.918918918918919,
+     "rupee_acc": 0.918918918918919,
+     "fully_correct": 0.918918918918919
+    }
+   }
+  },
+  "pilot/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 1.0,
+    "verdict_macro_f1": 0.3383183781987371,
+    "verdict_accuracy": 0.4791666666666667,
+    "rupee_accuracy": 0.5368421052631579,
+    "citation_accuracy": 0.7872340425531915,
+    "deduction_fully_correct": 0.4583333333333333,
+    "total_recoverable_mae": 11998.924242424242,
+    "total_recoverable_exact": 0.18181818181818182,
+    "case_fully_correct": 0.17142857142857143
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.2387555557005184,
+     0.43137292551429174
+    ],
+    "rupee_accuracy": [
+     0.4567834138486312,
+     0.6036078531361551
+    ],
+    "citation_accuracy": [
+     0.6153846153846154,
+     0.9487179487179487
+    ],
+    "deduction_fully_correct": [
+     0.36248005319148935,
+     0.5392184401850627
+    ],
+    "total_recoverable_mae": [
+     7869.446370967741,
+     16164.126125541126
+    ],
+    "total_recoverable_exact": [
+     0.05714285714285714,
+     0.3235294117647059
+    ],
+    "json_valid_rate": [
+     1.0,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.6521739130434783,
+     "rupee_acc": 0.7391304347826086,
+     "fully_correct": 0.6521739130434783
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.47368421052631576,
+     "rupee_acc": 0.6842105263157895,
+     "fully_correct": 0.47368421052631576
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.36363636363636365,
+     "rupee_acc": 0.18181818181818182,
+     "fully_correct": 0.18181818181818182
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.13333333333333333,
+     "rupee_acc": 0.07142857142857142,
+     "fully_correct": 0.13333333333333333
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.8333333333333334,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.4791666666666667,
+     "rupee_acc": 0.5368421052631579,
+     "fully_correct": 0.4583333333333333
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.4791666666666667,
+     "rupee_acc": 0.5368421052631579,
+     "fully_correct": 0.4583333333333333
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.2619047619047619,
+     "rupee_acc": 0.2619047619047619,
+     "fully_correct": 0.2619047619047619
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.6,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.2
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.6530612244897959,
+     "rupee_acc": 0.8163265306122449,
+     "fully_correct": 0.6530612244897959
+    }
+   }
+  },
+  "reference/awards": {
+   "summary": {
+    "cases": 35,
+    "deductions": 96,
+    "json_valid_rate": 0.8857142857142857,
+    "verdict_macro_f1": 0.28837270937452675,
+    "verdict_accuracy": 0.3541666666666667,
+    "rupee_accuracy": 0.5157894736842106,
+    "citation_accuracy": 0.6382978723404256,
+    "deduction_fully_correct": 0.3541666666666667,
+    "total_recoverable_mae": 13787.78484848485,
+    "total_recoverable_exact": 0.21212121212121213,
+    "case_fully_correct": 0.17142857142857143
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.19284454406629317,
+     0.3756225260588468
+    ],
+    "rupee_accuracy": [
+     0.36259920634920634,
+     0.6595988678508685
+    ],
+    "citation_accuracy": [
+     0.42102631578947364,
+     0.8667391304347826
+    ],
+    "deduction_fully_correct": [
+     0.232973939703628,
+     0.475750839306778
+    ],
+    "total_recoverable_mae": [
+     8531.621217008798,
+     19748.56962121211
+    ],
+    "total_recoverable_exact": [
+     0.08823529411764706,
+     0.36363636363636365
+    ],
+    "json_valid_rate": [
+     0.7714285714285715,
+     0.9714285714285714
+    ]
+   },
+   "by_error_type": {
+    "award:arithmetic": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.0
+    },
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:icu_cap": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:icu_room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.0
+    },
+    "award:non_payable": {
+     "n": 23,
+     "verdict_acc": 0.5652173913043478,
+     "rupee_acc": 0.782608695652174,
+     "fully_correct": 0.5652173913043478
+    },
+    "award:other": {
+     "n": 19,
+     "verdict_acc": 0.15789473684210525,
+     "rupee_acc": 0.47368421052631576,
+     "fully_correct": 0.15789473684210525
+    },
+    "award:prop_no_differential_billing": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:prop_on_diagnostics": {
+     "n": 3,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "award:proportionate": {
+     "n": 11,
+     "verdict_acc": 0.36363636363636365,
+     "rupee_acc": 0.36363636363636365,
+     "fully_correct": 0.36363636363636365
+    },
+    "award:reasonable_customary": {
+     "n": 15,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.14285714285714285,
+     "fully_correct": 0.2
+    },
+    "award:room_cap": {
+     "n": 12,
+     "verdict_acc": 0.4166666666666667,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.4166666666666667
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.75
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 96,
+     "verdict_acc": 0.3541666666666667,
+     "rupee_acc": 0.5157894736842106,
+     "fully_correct": 0.3541666666666667
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 96,
+     "verdict_acc": 0.3541666666666667,
+     "rupee_acc": 0.5157894736842106,
+     "fully_correct": 0.3541666666666667
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 42,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.38095238095238093,
+     "fully_correct": 0.3333333333333333
+    },
+    "partially_valid": {
+     "n": 5,
+     "verdict_acc": 0.2,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.2
+    },
+    "valid": {
+     "n": 49,
+     "verdict_acc": 0.3877551020408163,
+     "rupee_acc": 0.673469387755102,
+     "fully_correct": 0.3877551020408163
+    }
+   }
+  },
+  "reference/awards2": {
+   "summary": {
+    "cases": 29,
+    "deductions": 45,
+    "json_valid_rate": 0.896551724137931,
+    "verdict_macro_f1": 0.3301169590643275,
+    "verdict_accuracy": 0.4,
+    "rupee_accuracy": 0.5588235294117647,
+    "citation_accuracy": 0.7058823529411765,
+    "deduction_fully_correct": 0.4,
+    "total_recoverable_mae": 29253.666666666668,
+    "total_recoverable_exact": 0.5555555555555556,
+    "case_fully_correct": 0.3448275862068966
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.20093750000000002,
+     0.4219225741431658
+    ],
+    "rupee_accuracy": [
+     0.3548387096774194,
+     0.7647549019607842
+    ],
+    "citation_accuracy": [
+     0.36363636363636365,
+     0.9166666666666666
+    ],
+    "deduction_fully_correct": [
+     0.25,
+     0.5490196078431373
+    ],
+    "total_recoverable_mae": [
+     3279.795,
+     68527.62450980392
+    ],
+    "total_recoverable_exact": [
+     0.3125,
+     0.7777777777777778
+    ],
+    "json_valid_rate": [
+     0.7586206896551724,
+     1.0
+    ]
+   },
+   "by_error_type": {
+    "award:non_payable": {
+     "n": 6,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.5
+    },
+    "award:other": {
+     "n": 20,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.6,
+     "fully_correct": 0.4
+    },
+    "award:proportionate": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.25
+    },
+    "award:reasonable_customary": {
+     "n": 9,
+     "verdict_acc": 0.4444444444444444,
+     "rupee_acc": 0.5714285714285714,
+     "fully_correct": 0.4444444444444444
+    },
+    "award:room_cap": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": NaN,
+     "fully_correct": 0.0
+    },
+    "award:sublimit": {
+     "n": 4,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    },
+    "award:waiting_period": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 45,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.5588235294117647,
+     "fully_correct": 0.4
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 45,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.5588235294117647,
+     "fully_correct": 0.4
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 22,
+     "verdict_acc": 0.5454545454545454,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5454545454545454
+    },
+    "partially_valid": {
+     "n": 11,
+     "verdict_acc": 0.09090909090909091,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.09090909090909091
+    },
+    "valid": {
+     "n": 12,
+     "verdict_acc": 0.4166666666666667,
+     "rupee_acc": 0.75,
+     "fully_correct": 0.4166666666666667
+    }
+   }
+  },
+  "reference/awards3": {
+   "summary": {
+    "cases": 43,
+    "deductions": 91,
+    "json_valid_rate": 0.8604651162790697,
+    "verdict_macro_f1": 0.4175079642841118,
+    "verdict_accuracy": 0.5714285714285714,
+    "rupee_accuracy": 0.5952380952380952,
+    "citation_accuracy": 0.7916666666666666,
+    "deduction_fully_correct": 0.5164835164835165,
+    "total_recoverable_mae": 6763.74358974359,
+    "total_recoverable_exact": 0.5641025641025641,
+    "case_fully_correct": 0.4418604651162791
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.30592752507223203,
+     0.5236176613425426
+    ],
+    "rupee_accuracy": [
+     0.43585526315789475,
+     0.740751633986928
+    ],
+    "citation_accuracy": [
+     0.5909090909090909,
+     0.9334374999999999
+    ],
+    "deduction_fully_correct": [
+     0.3788854489164087,
+     0.661992302653128
+    ],
+    "total_recoverable_mae": [
+     3022.5677631578947,
+     12052.695
+    ],
+    "total_recoverable_exact": [
+     0.41025641025641024,
+     0.725
+    ],
+    "json_valid_rate": [
+     0.7441860465116279,
+     0.9534883720930233
+    ]
+   },
+   "by_error_type": {
+    "award:copay": {
+     "n": 2,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:non_payable": {
+     "n": 30,
+     "verdict_acc": 0.5666666666666667,
+     "rupee_acc": 0.6206896551724138,
+     "fully_correct": 0.5
+    },
+    "award:other": {
+     "n": 11,
+     "verdict_acc": 0.45454545454545453,
+     "rupee_acc": 0.5454545454545454,
+     "fully_correct": 0.45454545454545453
+    },
+    "award:pre_post_hospitalisation": {
+     "n": 4,
+     "verdict_acc": 0.75,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "award:prop_on_diagnostics": {
+     "n": 1,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "award:proportionate": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "award:reasonable_customary": {
+     "n": 27,
+     "verdict_acc": 0.5555555555555556,
+     "rupee_acc": 0.5652173913043478,
+     "fully_correct": 0.5185185185185185
+    },
+    "award:room_cap": {
+     "n": 7,
+     "verdict_acc": 0.5714285714285714,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.42857142857142855
+    },
+    "award:sublimit": {
+     "n": 3,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.3333333333333333
+    },
+    "award:waiting_period": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 91,
+     "verdict_acc": 0.5714285714285714,
+     "rupee_acc": 0.5952380952380952,
+     "fully_correct": 0.5164835164835165
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 91,
+     "verdict_acc": 0.5714285714285714,
+     "rupee_acc": 0.5952380952380952,
+     "fully_correct": 0.5164835164835165
+    }
+   },
+   "by_gold_verdict": {
+    "invalid": {
+     "n": 39,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6216216216216216,
+     "fully_correct": 0.6410256410256411
+    },
+    "partially_valid": {
+     "n": 12,
+     "verdict_acc": 0.16666666666666666,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "valid": {
+     "n": 40,
+     "verdict_acc": 0.6,
+     "rupee_acc": 0.6923076923076923,
+     "fully_correct": 0.55
+    }
+   }
+  },
+  "reference/test": {
+   "summary": {
+    "cases": 200,
+    "deductions": 1130,
+    "json_valid_rate": 0.47,
+    "verdict_macro_f1": 0.26547728734233306,
+    "verdict_accuracy": 0.2415929203539823,
+    "rupee_accuracy": 0.22831858407079647,
+    "citation_accuracy": 0.2752212389380531,
+    "deduction_fully_correct": 0.2247787610619469,
+    "total_recoverable_mae": 7955.9802500000005,
+    "total_recoverable_exact": 0.22,
+    "case_fully_correct": 0.085
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.21513406513162592,
+     0.37796830927382735
+    ],
+    "rupee_accuracy": [
+     0.17472934158197084,
+     0.2871499358696354
+    ],
+    "citation_accuracy": [
+     0.21257910788262918,
+     0.34623655827053385
+    ],
+    "deduction_fully_correct": [
+     0.17273188307581097,
+     0.2844545744940237
+    ],
+    "total_recoverable_mae": [
+     5425.690430000001,
+     10642.97856625
+    ],
+    "total_recoverable_exact": [
+     0.16487500000000002,
+     0.28
+    ],
+    "json_valid_rate": [
+     0.405,
+     0.535
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 41,
+     "verdict_acc": 0.12195121951219512,
+     "rupee_acc": 0.0975609756097561,
+     "fully_correct": 0.0975609756097561
+    },
+    "copay_not_applicable": {
+     "n": 14,
+     "verdict_acc": 0.14285714285714285,
+     "rupee_acc": 0.14285714285714285,
+     "fully_correct": 0.14285714285714285
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 33,
+     "verdict_acc": 0.3939393939393939,
+     "rupee_acc": 0.030303030303030304,
+     "fully_correct": 0.030303030303030304
+    },
+    "correct_deduction": {
+     "n": 879,
+     "verdict_acc": 0.22639362912400454,
+     "rupee_acc": 0.22525597269624573,
+     "fully_correct": 0.22184300341296928
+    },
+    "db_unknown": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.0
+    },
+    "double_deduction": {
+     "n": 21,
+     "verdict_acc": 0.2857142857142857,
+     "rupee_acc": 0.23809523809523808,
+     "fully_correct": 0.23809523809523808
+    },
+    "non_payable_misclassified": {
+     "n": 42,
+     "verdict_acc": 0.4523809523809524,
+     "rupee_acc": 0.42857142857142855,
+     "fully_correct": 0.42857142857142855
+    },
+    "prop_on_consumables": {
+     "n": 15,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "prop_on_diagnostics": {
+     "n": 12,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "prop_on_icu": {
+     "n": 5,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "prop_on_implants": {
+     "n": 5,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.4
+    },
+    "prop_on_pharmacy": {
+     "n": 39,
+     "verdict_acc": 0.2564102564102564,
+     "rupee_acc": 0.2564102564102564,
+     "fully_correct": 0.2564102564102564
+    },
+    "prop_without_differential_billing": {
+     "n": 6,
+     "verdict_acc": 0.16666666666666666,
+     "rupee_acc": 0.16666666666666666,
+     "fully_correct": 0.16666666666666666
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 1.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 1.0
+    },
+    "waiting_period_misapplied": {
+     "n": 8,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "wrong_sublimit": {
+     "n": 4,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 582,
+     "verdict_acc": 0.19072164948453607,
+     "rupee_acc": 0.17869415807560138,
+     "fully_correct": 0.17353951890034364
+    },
+    "True": {
+     "n": 548,
+     "verdict_acc": 0.2956204379562044,
+     "rupee_acc": 0.28102189781021897,
+     "fully_correct": 0.2791970802919708
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 1130,
+     "verdict_acc": 0.2415929203539823,
+     "rupee_acc": 0.22831858407079647,
+     "fully_correct": 0.2247787610619469
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 1.0,
+     "fully_correct": 0.0
+    },
+    "invalid": {
+     "n": 164,
+     "verdict_acc": 0.34146341463414637,
+     "rupee_acc": 0.32926829268292684,
+     "fully_correct": 0.32926829268292684
+    },
+    "partially_valid": {
+     "n": 86,
+     "verdict_acc": 0.20930232558139536,
+     "rupee_acc": 0.05813953488372093,
+     "fully_correct": 0.05813953488372093
+    },
+    "valid": {
+     "n": 879,
+     "verdict_acc": 0.22639362912400454,
+     "rupee_acc": 0.22525597269624573,
+     "fully_correct": 0.22184300341296928
+    }
+   }
+  },
+  "reference/test_hi": {
+   "summary": {
+    "cases": 100,
+    "deductions": 525,
+    "json_valid_rate": 0.5,
+    "verdict_macro_f1": 0.32220036994116596,
+    "verdict_accuracy": 0.2761904761904762,
+    "rupee_accuracy": 0.2742857142857143,
+    "citation_accuracy": 0.32571428571428573,
+    "deduction_fully_correct": 0.25523809523809526,
+    "total_recoverable_mae": 11837.1455,
+    "total_recoverable_exact": 0.26,
+    "case_fully_correct": 0.11
+   },
+   "ci95": {
+    "verdict_macro_f1": [
+     0.21858140379367832,
+     0.4457506223028938
+    ],
+    "rupee_accuracy": [
+     0.18265796703296702,
+     0.37617961300487435
+    ],
+    "citation_accuracy": [
+     0.22855158730158728,
+     0.43984169540061946
+    ],
+    "deduction_fully_correct": [
+     0.1659994961324763,
+     0.3537102407049215
+    ],
+    "total_recoverable_mae": [
+     6941.925375,
+     17716.0264375
+    ],
+    "total_recoverable_exact": [
+     0.17975000000000002,
+     0.34
+    ],
+    "json_valid_rate": [
+     0.40975,
+     0.5902499999999997
+    ]
+   },
+   "by_error_type": {
+    "arithmetic_error": {
+     "n": 24,
+     "verdict_acc": 0.16666666666666666,
+     "rupee_acc": 0.125,
+     "fully_correct": 0.125
+    },
+    "copay_not_applicable": {
+     "n": 8,
+     "verdict_acc": 0.625,
+     "rupee_acc": 0.625,
+     "fully_correct": 0.625
+    },
+    "copay_on_billed_not_admissible": {
+     "n": 15,
+     "verdict_acc": 0.13333333333333333,
+     "rupee_acc": 0.06666666666666667,
+     "fully_correct": 0.06666666666666667
+    },
+    "correct_deduction": {
+     "n": 370,
+     "verdict_acc": 0.26216216216216215,
+     "rupee_acc": 0.25675675675675674,
+     "fully_correct": 0.24324324324324326
+    },
+    "db_unknown": {
+     "n": 10,
+     "verdict_acc": 0.1,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.0
+    },
+    "double_deduction": {
+     "n": 8,
+     "verdict_acc": 0.25,
+     "rupee_acc": 0.25,
+     "fully_correct": 0.25
+    },
+    "non_payable_misclassified": {
+     "n": 21,
+     "verdict_acc": 0.3333333333333333,
+     "rupee_acc": 0.3333333333333333,
+     "fully_correct": 0.3333333333333333
+    },
+    "prop_on_consumables": {
+     "n": 16,
+     "verdict_acc": 0.625,
+     "rupee_acc": 0.6875,
+     "fully_correct": 0.625
+    },
+    "prop_on_diagnostics": {
+     "n": 8,
+     "verdict_acc": 0.625,
+     "rupee_acc": 0.625,
+     "fully_correct": 0.625
+    },
+    "prop_on_icu": {
+     "n": 1,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "prop_on_implants": {
+     "n": 3,
+     "verdict_acc": 0.6666666666666666,
+     "rupee_acc": 0.6666666666666666,
+     "fully_correct": 0.6666666666666666
+    },
+    "prop_on_pharmacy": {
+     "n": 17,
+     "verdict_acc": 0.23529411764705882,
+     "rupee_acc": 0.23529411764705882,
+     "fully_correct": 0.23529411764705882
+    },
+    "prop_without_differential_billing": {
+     "n": 8,
+     "verdict_acc": 0.5,
+     "rupee_acc": 0.5,
+     "fully_correct": 0.5
+    },
+    "rider_ignored": {
+     "n": 5,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "waiting_period_misapplied": {
+     "n": 6,
+     "verdict_acc": 0.0,
+     "rupee_acc": 0.0,
+     "fully_correct": 0.0
+    },
+    "wrong_sublimit": {
+     "n": 5,
+     "verdict_acc": 0.4,
+     "rupee_acc": 0.2,
+     "fully_correct": 0.2
+    }
+   },
+   "by_heldout_policy": {
+    "False": {
+     "n": 315,
+     "verdict_acc": 0.2634920634920635,
+     "rupee_acc": 0.2634920634920635,
+     "fully_correct": 0.24126984126984127
+    },
+    "True": {
+     "n": 210,
+     "verdict_acc": 0.29523809523809524,
+     "rupee_acc": 0.2904761904761905,
+     "fully_correct": 0.2761904761904762
+    }
+   },
+   "by_language": {
+    "hi": {
+     "n": 525,
+     "verdict_acc": 0.2761904761904762,
+     "rupee_acc": 0.2742857142857143,
+     "fully_correct": 0.25523809523809526
+    }
+   },
+   "by_gold_verdict": {
+    "cannot_determine": {
+     "n": 10,
+     "verdict_acc": 0.1,
+     "rupee_acc": 0.4,
+     "fully_correct": 0.0
+    },
+    "invalid": {
+     "n": 95,
+     "verdict_acc": 0.4105263157894737,
+     "rupee_acc": 0.42105263157894735,
+     "fully_correct": 0.4105263157894737
+    },
+    "partially_valid": {
+     "n": 50,
+     "verdict_acc": 0.16,
+     "rupee_acc": 0.1,
+     "fully_correct": 0.1
+    },
+    "valid": {
+     "n": 370,
+     "verdict_acc": 0.26216216216216215,
+     "rupee_acc": 0.25675675675675674,
+     "fully_correct": 0.24324324324324326
+    }
+   }
+  }
+ },
+ "mcnemar_vs_base": {
+  "base3shot_vs_base/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 14,
+   "a_right_b_wrong": 9,
+   "p_value": 0.4048728942871094
+  },
+  "base3shot_vs_base/awards2": {
+   "pairs": 45,
+   "a_wrong_b_right": 3,
+   "a_right_b_wrong": 5,
+   "p_value": 0.7265625
+  },
+  "base3shot_vs_base/awards3": {
+   "pairs": 91,
+   "a_wrong_b_right": 19,
+   "a_right_b_wrong": 14,
+   "p_value": 0.48685024166479707
+  },
+  "base3shot_vs_base/test": {
+   "pairs": 1130,
+   "a_wrong_b_right": 307,
+   "a_right_b_wrong": 37,
+   "p_value": 4.40289943614465e-54
+  },
+  "claimshield_vs_base/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 32,
+   "a_right_b_wrong": 7,
+   "p_value": 7.025478407740593e-05
+  },
+  "claimshield_vs_base/awards2": {
+   "pairs": 45,
+   "a_wrong_b_right": 6,
+   "a_right_b_wrong": 6,
+   "p_value": 1.0
+  },
+  "claimshield_vs_base/awards3": {
+   "pairs": 91,
+   "a_wrong_b_right": 37,
+   "a_right_b_wrong": 19,
+   "p_value": 0.022241389472860106
+  },
+  "claimshield_vs_base/test": {
+   "pairs": 1130,
+   "a_wrong_b_right": 876,
+   "a_right_b_wrong": 1,
+   "p_value": 1.7426826774467944e-261
+  },
+  "claimshield_vs_base/test_hi": {
+   "pairs": 525,
+   "a_wrong_b_right": 353,
+   "a_right_b_wrong": 6,
+   "p_value": 4.939223619723947e-96
+  },
+  "followup_vs_base/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 28,
+   "a_right_b_wrong": 5,
+   "p_value": 6.618769839406013e-05
+  },
+  "followup_vs_base/awards2": {
+   "pairs": 45,
+   "a_wrong_b_right": 10,
+   "a_right_b_wrong": 8,
+   "p_value": 0.8145294189453125
+  },
+  "followup_vs_base/awards3": {
+   "pairs": 91,
+   "a_wrong_b_right": 34,
+   "a_right_b_wrong": 13,
+   "p_value": 0.0030876764615186394
+  },
+  "followup_vs_base/test": {
+   "pairs": 1130,
+   "a_wrong_b_right": 871,
+   "a_right_b_wrong": 2,
+   "p_value": 1.2115479304078487e-257
+  },
+  "followup_vs_base/test_hi": {
+   "pairs": 525,
+   "a_wrong_b_right": 356,
+   "a_right_b_wrong": 8,
+   "p_value": 3.8510300429193565e-94
+  },
+  "pilot_vs_base/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 30,
+   "a_right_b_wrong": 9,
+   "p_value": 0.0010650196345523
+  },
+  "reference_vs_base/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 21,
+   "a_right_b_wrong": 10,
+   "p_value": 0.07075554598122835
+  },
+  "reference_vs_base/awards2": {
+   "pairs": 45,
+   "a_wrong_b_right": 8,
+   "a_right_b_wrong": 4,
+   "p_value": 0.3876953125
+  },
+  "reference_vs_base/awards3": {
+   "pairs": 91,
+   "a_wrong_b_right": 33,
+   "a_right_b_wrong": 12,
+   "p_value": 0.002458900322096724
+  },
+  "reference_vs_base/test": {
+   "pairs": 1130,
+   "a_wrong_b_right": 188,
+   "a_right_b_wrong": 118,
+   "p_value": 7.482402360943494e-05
+  },
+  "reference_vs_base/test_hi": {
+   "pairs": 525,
+   "a_wrong_b_right": 108,
+   "a_right_b_wrong": 83,
+   "p_value": 0.08219129693943296
+  }
+ },
+ "mcnemar_v2_vs_v1": {
+  "followup_vs_claimshield/awards": {
+   "pairs": 96,
+   "a_wrong_b_right": 7,
+   "a_right_b_wrong": 9,
+   "p_value": 0.803619384765625
+  },
+  "followup_vs_claimshield/awards2": {
+   "pairs": 45,
+   "a_wrong_b_right": 6,
+   "a_right_b_wrong": 4,
+   "p_value": 0.75390625
+  },
+  "followup_vs_claimshield/awards3": {
+   "pairs": 91,
+   "a_wrong_b_right": 6,
+   "a_right_b_wrong": 3,
+   "p_value": 0.5078125
+  },
+  "followup_vs_claimshield/test": {
+   "pairs": 1130,
+   "a_wrong_b_right": 3,
+   "a_right_b_wrong": 9,
+   "p_value": 0.14599609375
+  },
+  "followup_vs_claimshield/test_hi": {
+   "pairs": 525,
+   "a_wrong_b_right": 6,
+   "a_right_b_wrong": 5,
+   "p_value": 1.0
+  }
+ },
+ "total_error_vs_base": {
+  "base3shot_vs_base/awards": {
+   "cases": 33,
+   "mae_a": 43515.30303030303,
+   "mae_b": 23537.572727272727,
+   "b_better": 12,
+   "b_worse": 12,
+   "ties": 9,
+   "wilcoxon_p": 0.6070522480710051,
+   "mae_diff_ci95": [
+    -1433.6938636363634,
+    52737.392348484835
+   ]
+  },
+  "base3shot_vs_base/awards2": {
+   "cases": 18,
+   "mae_a": 52125.5,
+   "mae_b": 41200.88888888889,
+   "b_better": 8,
+   "b_worse": 4,
+   "ties": 6,
+   "wilcoxon_p": 0.1823383541807685,
+   "mae_diff_ci95": [
+    -3280.2055555555553,
+    27298.40972222222
+   ]
+  },
+  "base3shot_vs_base/awards3": {
+   "cases": 39,
+   "mae_a": 49128.776923076926,
+   "mae_b": 50315.61538461538,
+   "b_better": 14,
+   "b_worse": 12,
+   "ties": 13,
+   "wilcoxon_p": 0.5171954796675735,
+   "mae_diff_ci95": [
+    -28746.870512820515,
+    22540.251730769192
+   ]
+  },
+  "base3shot_vs_base/test": {
+   "cases": 200,
+   "mae_a": 59993.63217499999,
+   "mae_b": 68025.15085,
+   "b_better": 70,
+   "b_worse": 85,
+   "ties": 45,
+   "wilcoxon_p": 0.0959135569588995,
+   "mae_diff_ci95": [
+    -17987.707194375,
+    1831.545806249997
+   ]
+  },
+  "claimshield_vs_base/awards": {
+   "cases": 33,
+   "mae_a": 43515.30303030303,
+   "mae_b": 12679.787878787878,
+   "b_better": 23,
+   "b_worse": 7,
+   "ties": 3,
+   "wilcoxon_p": 0.0021052603409003655,
+   "mae_diff_ci95": [
+    8451.555303030304,
+    63645.934090909075
+   ]
+  },
+  "claimshield_vs_base/awards2": {
+   "cases": 18,
+   "mae_a": 52125.5,
+   "mae_b": 14444.555555555555,
+   "b_better": 13,
+   "b_worse": 2,
+   "ties": 3,
+   "wilcoxon_p": 0.010593539088689496,
+   "mae_diff_ci95": [
+    14352.925000000001,
+    63645.09444444443
+   ]
+  },
+  "claimshield_vs_base/awards3": {
+   "cases": 39,
+   "mae_a": 49128.776923076926,
+   "mae_b": 16767.82051282051,
+   "b_better": 26,
+   "b_worse": 12,
+   "ties": 1,
+   "wilcoxon_p": 0.00479145571725595,
+   "mae_diff_ci95": [
+    12777.070512820514,
+    54111.084999999985
+   ]
+  },
+  "claimshield_vs_base/test": {
+   "cases": 200,
+   "mae_a": 59993.63217499999,
+   "mae_b": 3235.55,
+   "b_better": 161,
+   "b_worse": 9,
+   "ties": 30,
+   "wilcoxon_p": 6.75826601508269e-26,
+   "mae_diff_ci95": [
+    47613.051625,
+    66494.54757562498
+   ]
+  },
+  "claimshield_vs_base/test_hi": {
+   "cases": 100,
+   "mae_a": 60426.503724999995,
+   "mae_b": 6076.42,
+   "b_better": 76,
+   "b_worse": 3,
+   "ties": 21,
+   "wilcoxon_p": 8.093825234543893e-13,
+   "mae_diff_ci95": [
+    41000.367308125,
+    68651.12262499999
+   ]
+  },
+  "followup_vs_base/awards": {
+   "cases": 33,
+   "mae_a": 43515.30303030303,
+   "mae_b": 12085.09090909091,
+   "b_better": 25,
+   "b_worse": 6,
+   "ties": 2,
+   "wilcoxon_p": 0.0009937204737517937,
+   "mae_diff_ci95": [
+    8903.68787878788,
+    64450.13787878785
+   ]
+  },
+  "followup_vs_base/awards2": {
+   "cases": 18,
+   "mae_a": 52125.5,
+   "mae_b": 18609.722222222223,
+   "b_better": 12,
+   "b_worse": 4,
+   "ties": 2,
+   "wilcoxon_p": 0.03400102540139365,
+   "mae_diff_ci95": [
+    10001.365277777777,
+    60135.54305555555
+   ]
+  },
+  "followup_vs_base/awards3": {
+   "cases": 39,
+   "mae_a": 49128.776923076926,
+   "mae_b": 14950.076923076924,
+   "b_better": 28,
+   "b_worse": 10,
+   "ties": 1,
+   "wilcoxon_p": 0.0008737269406218601,
+   "mae_diff_ci95": [
+    16530.322243589744,
+    53455.43955128205
+   ]
+  },
+  "followup_vs_base/test": {
+   "cases": 200,
+   "mae_a": 59993.63217499999,
+   "mae_b": 2981.915,
+   "b_better": 160,
+   "b_worse": 7,
+   "ties": 33,
+   "wilcoxon_p": 2.3609642485752184e-26,
+   "mae_diff_ci95": [
+    47794.215014375,
+    66901.34289875001
+   ]
+  },
+  "followup_vs_base/test_hi": {
+   "cases": 100,
+   "mae_a": 60426.503724999995,
+   "mae_b": 4103.45,
+   "b_better": 79,
+   "b_worse": 2,
+   "ties": 19,
+   "wilcoxon_p": 4.688477575601376e-14,
+   "mae_diff_ci95": [
+    43325.737663125,
+    70294.23182812498
+   ]
+  },
+  "pilot_vs_base/awards": {
+   "cases": 33,
+   "mae_a": 43515.30303030303,
+   "mae_b": 11998.924242424242,
+   "b_better": 20,
+   "b_worse": 6,
+   "ties": 7,
+   "wilcoxon_p": 0.0008382847814406837,
+   "mae_diff_ci95": [
+    9730.5,
+    64206.16363636362
+   ]
+  },
+  "reference_vs_base/awards": {
+   "cases": 33,
+   "mae_a": 43515.30303030303,
+   "mae_b": 13787.78484848485,
+   "b_better": 18,
+   "b_worse": 9,
+   "ties": 6,
+   "wilcoxon_p": 0.003939075901134854,
+   "mae_diff_ci95": [
+    8107.83553030303,
+    62945.43878787878
+   ]
+  },
+  "reference_vs_base/awards2": {
+   "cases": 18,
+   "mae_a": 52125.5,
+   "mae_b": 29253.666666666668,
+   "b_better": 12,
+   "b_worse": 3,
+   "ties": 3,
+   "wilcoxon_p": 0.02675655362446764,
+   "mae_diff_ci95": [
+    -14794.113888888887,
+    54615.09583333331
+   ]
+  },
+  "reference_vs_base/awards3": {
+   "cases": 39,
+   "mae_a": 49128.776923076926,
+   "mae_b": 6763.74358974359,
+   "b_better": 29,
+   "b_worse": 5,
+   "ties": 5,
+   "wilcoxon_p": 5.666069986246569e-05,
+   "mae_diff_ci95": [
+    24114.128653846157,
+    62243.77435897432
+   ]
+  },
+  "reference_vs_base/test": {
+   "cases": 200,
+   "mae_a": 59993.63217499999,
+   "mae_b": 7955.9802500000005,
+   "b_better": 127,
+   "b_worse": 11,
+   "ties": 62,
+   "wilcoxon_p": 9.529144327143167e-22,
+   "mae_diff_ci95": [
+    42965.082241874996,
+    61553.464673124996
+   ]
+  },
+  "reference_vs_base/test_hi": {
+   "cases": 100,
+   "mae_a": 60426.503724999995,
+   "mae_b": 11837.145499999999,
+   "b_better": 71,
+   "b_worse": 10,
+   "ties": 19,
+   "wilcoxon_p": 4.908774941805105e-10,
+   "mae_diff_ci95": [
+    34855.263904374995,
+    63443.33867437498
+   ]
+  }
+ }
+}
