@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimShield: auditing health-insurance deductions, line by line</title>
+<meta name="description" content="ClaimShield is a small open model that audits each deduction on an Indian health-insurance settlement, cites the policy clause and drafts the grievance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F2F1EC'/%3E%3Cpath d='M6 17c6-1 13-2 20-3' stroke='%23B3261E' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#ch1">Skip to the story</a>
+
+<p class="folio" aria-hidden="true"><span class="folio-num"></span><span class="folio-title">ClaimShield</span></p>
+
+<!-- Title page: type on paper, no media above the fold -->
+<header class="title-page ground-paper" id="top" data-folio="" data-title="ClaimShield">
+  <p class="masthead"><span class="wordmark">ClaimShield</span></p>
+  <h1 class="headline">The insurer cut your claim. Was <span class="marked">every cut<svg class="ink-under" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 13 C 60 8, 140 16, 205 10 S 280 9, 297 12"/></svg></span> allowed?</h1>
+  <p class="dek">A small open model that audits each deduction against your policy, cites the clause and drafts the grievance.</p>
+  <a class="cta-link" href="#ch3">Read the audit</a>
+</header>
+
+<main>
+
+<!-- I. The cut -->
+<section class="chapter ground-paper" id="ch1" data-folio="I" data-title="The cut">
+  <header class="intertitle"><span class="numeral">I</span><h2>The cut</h2></header>
+  <div class="spread spread--one">
+    <div class="prose">
+      <p class="lede reveal">When a hospital bill reaches a health insurer in India, the payment that comes back is often smaller than the bill. The settlement letter lists the deductions, each with a short reason: room rent above the limit, proportionate deduction, item not payable. Most policyholders cannot tell which of those lines their policy actually allows.</p>
+      <p class="reveal">We rebuilt <span class="fig" data-k="awards.cases"></span> decided complaints, line by line, from published Insurance Ombudsman awards, 2012 to 2016. In them, insurers had deducted <span class="fig" data-k="awards.deducted_rupees" data-fmt="rs" data-count></span> across <span class="fig" data-k="awards.deductions"></span> lines of the bill. The Ombudsman set aside <span class="fig" data-k="awards.set_aside_lines" data-count></span> of those lines, worth <span class="fig fig--ink" data-k="awards.set_aside_rupees" data-fmt="rs" data-count></span>.</p>
+      <p class="reveal">Every one of those reversals happened because somebody complained, quoted the policy back to the insurer, and waited for a decision. ClaimShield is meant to make the first step, finding the cuts that do not hold, take a minute instead.</p>
+    </div>
+    <figure class="pull reveal">
+      <blockquote><p>&ldquo;<span data-k="sheet.deductions.2.reason"></span>&rdquo;</p></blockquote>
+      <figcaption>The entire reason given for a <span data-k="sheet.deductions.2.amount" data-fmt="rs"></span> deduction. Award <span data-k="sheet.id"></span>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- II. The bill (quiet chapter before the peak) -->
+<section class="chapter ground-news" id="ch2" data-folio="II" data-title="The bill">
+  <header class="intertitle"><span class="numeral">II</span><h2>The bill</h2></header>
+  <div class="spread spread--doc">
+    <figure class="doc-col">
+      <article class="doc doc--bill lift" aria-label="Hospital bill, award case">
+        <header class="doc-head">
+          <p class="doc-kind">Final bill</p>
+          <p class="doc-meta"><span data-k="sheet.diagnosis"></span><br><span data-k="sheet.days"></span> days in hospital</p>
+        </header>
+        <table class="doc-table" id="bill-table">
+          <thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
+          <tbody></tbody>
+          <tfoot><tr><th scope="row">Total billed</th><td class="num" data-k="sheet.claimed" data-fmt="rs"></td></tr></tfoot>
+        </table>
+      </article>
+      <figcaption class="caption">Rebuilt from the published award <span data-k="sheet.id"></span>. Amounts are the award's; names and hospital withheld; layout ours.</figcaption>
+    </figure>
+    <div class="prose prose--side">
+      <p class="reveal">The policy pays room rent up to 1% of the sum insured for each day. The sum insured was <span class="fig" data-k="sheet.sum_insured" data-fmt="rs"></span>, so the limit was <span class="fig" data-k="sheet.room_cap" data-fmt="rs"></span> a day.</p>
+      <p class="reveal">The hospital charged <span class="fig" data-k="sheet.room_rate" data-fmt="rs"></span> a day.</p>
+      <p class="reveal quiet">The insurer paid <span class="fig" data-k="sheet.paid" data-fmt="rs"></span> and held back <span class="fig" data-k="sheet.deducted" data-fmt="rs"></span>, in four lines.</p>
+    </div>
+  </div>
+</section>
+
+<!-- III. The red pen (peak) -->
+<section class="chapter ground-desk" id="ch3" data-folio="III" data-title="The red pen">
+  <header class="intertitle"><span class="numeral">III</span><h2>The red pen</h2></header>
+  <div class="audit" id="audit">
+    <div class="audit-stage">
+      <div class="audit-fit">
+        <article class="doc doc--sheet" aria-label="Insurer's deduction sheet, audited">
+          <header class="doc-head doc-head--sheet">
+            <p class="doc-kind">Claim settlement: deductions</p>
+            <dl class="doc-sums">
+              <div><dt>Claimed</dt><dd data-k="sheet.claimed" data-fmt="rs"></dd></div>
+              <div><dt>Paid</dt><dd data-k="sheet.paid" data-fmt="rs"></dd></div>
+              <div><dt>Deducted</dt><dd data-k="sheet.deducted" data-fmt="rs"></dd></div>
+            </dl>
+          </header>
+          <div class="sheet-cols" aria-hidden="true"><span>Bill item</span><span class="num">Deducted</span><span>Insurer's reason</span><span class="sheet-cols-audit">Audit</span></div>
+          <ol class="sheet-rows" id="sheet-rows"></ol>
+          <footer class="sheet-foot">
+            <p class="tally"><span class="tally-label">You can recover</span> <span class="tally-num" id="tally">₹0</span><svg class="tally-under" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 10 C 80 5, 160 13, 296 7"/></svg></p>
+          </footer>
+        </article>
+        <p class="audit-after" id="audit-after">The Ombudsman reached the same answer and set aside all three. <span class="audit-src">Award <span data-k="sheet.id"></span>, pseudonymised. Insurer as named in the award: <span data-k="sheet.insurer"></span>.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IV. The record -->
+<section class="chapter ground-paper" id="ch4" data-folio="IV" data-title="The record">
+  <header class="intertitle"><span class="numeral">IV</span><h2>The record</h2></header>
+  <div class="spread spread--ledger">
+    <div class="prose prose--narrow">
+      <p class="reveal">It is not one case. From four public compilations of Ombudsman awards we split out 886 decisions, read the 77 that itemised deductions, and kept every one that showed head-wise amounts and a ruling: <span class="fig" data-k="awards.cases"></span> awards, <span class="fig" data-k="awards.deductions"></span> deductions.</p>
+      <p class="reveal">Names, addresses, policy numbers, dates and hospitals are removed. Insurers are named, because they are the parties whose policy wording is being applied.</p>
+      <p class="reveal aside-note"><span class="fig" data-k="reasonable_customary"></span> of the <span data-k="awards.deductions"></span> deductions turn on whether a charge was &ldquo;reasonable and customary&rdquo;. No rule settles that, so those lines are scored on the verdict alone.</p>
+    </div>
+    <div class="ledger-wrap">
+      <table class="ledger" id="ledger">
+        <caption>Ombudsman awards in the real-world test set. Bar: share of the deducted amount that was set aside.</caption>
+        <thead><tr><th scope="col">Award</th><th scope="col" class="col-ins">Insurer</th><th scope="col">Treatment</th><th scope="col" class="num">Deducted</th><th scope="col" class="num">Set aside</th><th scope="col" class="col-bar"><span class="sr">Share set aside</span></th></tr></thead>
+        <tbody></tbody>
+        <tfoot><tr><th scope="row" colspan="3">All <span data-k="awards.cases"></span> awards</th><td class="num" data-k="awards.deducted_rupees" data-fmt="rs"></td><td class="num" data-k="awards.set_aside_rupees" data-fmt="rs"></td><td class="col-bar"></td></tr></tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- V. The test -->
+<section class="chapter ground-news" id="ch5" data-folio="V" data-title="The test">
+  <header class="intertitle"><span class="numeral">V</span><h2>The test</h2></header>
+  <div class="spread spread--results">
+    <div class="prose">
+      <p class="lede reveal">A deduction counts as right only when the verdict matches and the recoverable amount is within one rupee. Every label comes from the policy wording or the Ombudsman, never from another model.</p>
+      <p class="reveal">On the sheet you just watched:</p>
+      <ul class="same-sheet reveal" id="same-sheet"></ul>
+    </div>
+    <div class="results" id="results"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- Colophon -->
+<footer class="colophon ground-ink" id="colophon" data-folio="" data-title="Colophon">
+  <div class="colophon-grid">
+    <p class="wordmark wordmark--small">ClaimShield</p>
+    <div class="colophon-body">
+      <p>Training data: <span data-k="train.rows" data-fmt="int"></span> audits generated from <span data-k="policies"></span> real policy wordings by a rule engine, so every verdict and rupee amount is exact. Adaptive Data by Adaption rewrote prompts and explanations; a label gate kept the original text on <span data-k="gate.labels_changed" data-fmt="int"></span> rewrites that changed a verdict or an amount. Invent supplied <span data-k="invent_kept" data-fmt="int"></span> curated insurer phrasings, used in <span data-k="train.invented_reasons" data-fmt="int"></span> training cases, and <span data-k="train.hindi" data-fmt="int"></span> grievances were translated into Hindi. AutoScientist by Adaption fine-tuned Qwen3.5-4B with LoRA (v1). A follow-up run (v2) added <span data-k="followup.award_rows" data-fmt="int"></span> engine-labelled cases shaped like real Ombudsman disputes: lumped bill heads, terse reasons, trimmed policy terms. A blind set of awards, kept apart from all design work, chose between the two.</p>
+      <p class="colophon-cta" id="colophon-links">To see it work on real awards, open the <a data-link="hf_space" href="#">demo</a>. To audit a settlement of your own, take the model, the scorer and the prompt from the <a data-link="github" href="#">code repository</a>, the weights from <a data-link="hf_model" href="#">Hugging Face</a> or <a data-link="kaggle_model" href="#">Kaggle</a>, and the audits themselves from the <a data-link="hf_dataset" href="#">dataset</a>.</p>
+      <p class="disclaimer">Explainer and draft-writer, not legal or financial advice. Verify with your policy document, insurer, or the Insurance Ombudsman.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
