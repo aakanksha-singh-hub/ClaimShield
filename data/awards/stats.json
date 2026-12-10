@@ -1,0 +1,24 @@
+{
+  "cases": 35,
+  "deductions": 96,
+  "verdicts": {
+    "invalid": 42,
+    "valid": 49,
+    "partially_valid": 5
+  },
+  "slices": {
+    "icu_room_cap": 1,
+    "non_payable": 23,
+    "reasonable_customary": 15,
+    "room_cap": 12,
+    "proportionate": 11,
+    "other": 19,
+    "prop_no_differential_billing": 3,
+    "prop_on_diagnostics": 3,
+    "waiting_period": 1,
+    "icu_cap": 1,
+    "sublimit": 4,
+    "copay": 2,
+    "arithmetic": 1
+  }
+}

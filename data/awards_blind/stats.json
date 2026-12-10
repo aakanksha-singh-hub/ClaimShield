@@ -1,0 +1,18 @@
+{
+  "cases": 29,
+  "deductions": 45,
+  "verdicts": {
+    "invalid": 22,
+    "valid": 12,
+    "partially_valid": 11
+  },
+  "slices": {
+    "reasonable_customary": 9,
+    "other": 20,
+    "sublimit": 4,
+    "non_payable": 6,
+    "proportionate": 4,
+    "waiting_period": 1,
+    "room_cap": 1
+  }
+}
