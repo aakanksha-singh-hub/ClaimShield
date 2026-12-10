@@ -1238,6 +1238,188 @@ window.CS_DATA = {
  },
  "test_cases": 500,
  "reasonable_customary": 15,
+ "tryit": [
+  {
+   "id": "AC111",
+   "insurer": "The New India Assurance Co. Ltd.",
+   "diagnosis": "Bilateral RIRS with laser lithotripsy, DJ stenting, RGP, cystoscopy, hysteroscopy and IUCD removal",
+   "claimed": 180439.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 715.0,
+     "reason": "Non-consumable items",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "Non-consumable items are explicitly excluded under the policy terms.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "The deduction for non-consumable items is in order."
+    },
+    {
+     "id": "D2",
+     "amount": 52250.0,
+     "reason": "Not reasonable & customary (cl. 3.35)",
+     "m_verdict": "cannot_determine",
+     "m_rec": 0,
+     "m_expl": "The deduction for 'not reasonable & customary' requires specific grounds and a rate chart. As the insurer produced no rate charts and did not point out specific grounds, the validity cannot be determined.",
+     "g_verdict": "invalid",
+     "g_rec": 52250.0,
+     "g_expl": "The insurer gave no standard charges for the provider or prevailing charges in the area and no specific grounds, so the cut is not tenable."
+    }
+   ]
+  },
+  {
+   "id": "AC201",
+   "insurer": "Insurer (not named in award)",
+   "diagnosis": "Diverticular disease of colon with diverticular bleeding (shifted to a second hospital for lack of equipment)",
+   "claimed": 26168.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 3350.0,
+     "reason": "Not payable (cl. 4.4.21, 4.4.22)",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "Admission charges are explicitly excluded under clause 4.4.21.",
+     "g_verdict": "invalid",
+     "g_rec": 3350.0,
+     "g_expl": "Admission charges are payable under policy condition 4.4.22."
+    },
+    {
+     "id": "D2",
+     "amount": 13468.0,
+     "reason": "Service charges and non-medical items not payable (cl. 4.4.21, 4.4.22)",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "Service charges and non-medical items are explicitly excluded under clause 4.4.21.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "Service charges and non-medical items are not payable; the other deductions follow the policy terms."
+    }
+   ]
+  },
+  {
+   "id": "AC202",
+   "insurer": "The Oriental Insurance Co. Ltd.",
+   "diagnosis": "Cataract surgery on both eyes on separate dates (ACRYSOF IQ lens)",
+   "claimed": 76426.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 17157.0,
+     "reason": "Restricted to PPN package rate (cl. 3.25)",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "PPN package rate applied as per policy terms.",
+     "g_verdict": "invalid",
+     "g_rec": 17157.0,
+     "g_expl": "The insured was never told of the PPN hospitals or their package rates, so the PPN cut cannot be applied."
+    },
+    {
+     "id": "D2",
+     "amount": 16756.0,
+     "reason": "Restricted to PPN package rate (cl. 3.25)",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "PPN package rate applied as per policy terms.",
+     "g_verdict": "invalid",
+     "g_rec": 16756.0,
+     "g_expl": "The insured was never told of the PPN hospitals or their package rates, so the PPN cut cannot be applied."
+    }
+   ]
+  },
+  {
+   "id": "AC203",
+   "insurer": "United India Insurance Co. Ltd.",
+   "diagnosis": "Cervical canal stenosis",
+   "claimed": 204885.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 87885.0,
+     "reason": "Restricted to maximum limit of Rs 1,17,000 after 25% co-payment on the sum insured",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "The 25% co-payment on the sum insured of Rs 1,56,000 correctly limits the payable amount to Rs 1,17,000. The deduction of Rs 87,885 from the billed amount of Rs 204,885 is accurate.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "The tailor-made group policy caps the payable amount at the sum insured less the 25% co-payment."
+    },
+    {
+     "id": "D2",
+     "amount": 9352.0,
+     "reason": "Hospital discount adjusted against the maximum limit",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "The hospital discount of Rs 9,352 is correctly adjusted against the maximum payable limit, ensuring the final payment does not exceed Rs 1,17,000.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "The discount given by the hospital was not paid by the insured, so it is rightly adjusted."
+    }
+   ]
+  },
+  {
+   "id": "AC307",
+   "insurer": "United India Insurance Co. Ltd.",
+   "diagnosis": "Right hemithyroidectomy",
+   "claimed": 126883.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 12750.0,
+     "reason": "Surgeon charges above the hospital's own schedule of charges",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "Surgeon charges of Rs 54,000 exceed the hospital's schedule of charges (Rs 41,250) for a special room. The excess amount is correctly deducted.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "The hospital's schedule of charges quotes Rs 41,250 for surgeon charges in a special room; the cut of the excess stands."
+    },
+    {
+     "id": "D2",
+     "amount": 438.0,
+     "reason": "Medicines Rs 438 disallowed (cl. 3.33/4.16/4.21 cited for the deductions)",
+     "m_verdict": "invalid",
+     "m_rec": 438,
+     "m_expl": "Medicines were purchased with a valid prescription. The policy terms do not explicitly support a blanket disallowance of medicines without specific clause wording.",
+     "g_verdict": "invalid",
+     "g_rec": 438.0,
+     "g_expl": "The medicines were supported by a prescription."
+    }
+   ]
+  },
+  {
+   "id": "AC407",
+   "insurer": "National Insurance Co. Ltd.",
+   "diagnosis": "Adenotonsillectomy (coblation)",
+   "claimed": 57698.0,
+   "rows": [
+    {
+     "id": "D1",
+     "amount": 8780.0,
+     "reason": "Coblator not payable as per GIPSA package",
+     "m_verdict": "partially_valid",
+     "m_rec": 1280,
+     "m_expl": "The deduction exceeds the billed amount of Rs 7,500. While the coblator may not be payable under the GIPSA package, the deduction cannot exceed the actual billed amount.",
+     "g_verdict": "partially_valid",
+     "g_rec": 7500.0,
+     "g_expl": "The GIPSA package was not described in the policy terms and the insured was never told of it, so the coblator charge of Rs 7,500 in the hospital bill is payable."
+    },
+    {
+     "id": "D2",
+     "amount": 7766.0,
+     "reason": "Pre-hospitalisation expenses beyond 15 days before admission (cl. 3.4)",
+     "m_verdict": "valid",
+     "m_rec": 0,
+     "m_expl": "Pre-hospitalisation expenses incurred more than 15 days before admission are correctly excluded per policy terms.",
+     "g_verdict": "valid",
+     "g_rec": 0.0,
+     "g_expl": "The policy covers pre-hospitalisation expenses only up to 15 days before admission."
+    }
+   ]
+  }
+ ],
  "links": {
   "hf_model": "https://huggingface.co/aakanksha0205/claimshield-qwen3.5-4b",
   "hf_dataset": "https://huggingface.co/datasets/aakanksha0205/claimshield-claim-audits",

@@ -126,6 +126,64 @@
       </tbody></table>${mcLine(s)}</section>`;
   }).join("") + `<p class="res-note">Verdict F1 is macro-averaged over valid, invalid, partly valid and cannot-determine. &ldquo;Rupees exact&rdquo;: recoverable amount within one rupee. Same prompt, same 2,048-token budget, greedy decoding for every system. Per-row predictions and the scorer ship with the dataset.</p>`;
 
+  /* ---------- 5b. your turn: run the audit, then reveal the Ombudsman ---------- */
+  (() => {
+    const cases = D.tryit || [];
+    const tabs = $("#tryit-tabs");
+    if (!cases.length || !tabs) { const c = $("#ch6"); if (c) c.hidden = true; return; }
+    const still = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.gsap;
+    const vName = (v) => String(v || "no answer").replace("_", " ");
+    const vCls = (v) => "v-" + String(v || "no").split(" ")[0];
+    const money = (v) => (v == null ? "-" : rs(v));
+    const same = (r) => r.m_verdict === r.g_verdict && Math.abs((+r.m_rec || 0) - (+r.g_rec || 0)) <= 1;
+    let cur = 0;
+    const shortLabel = (d) => { const t = d.split("(")[0].split(",")[0].trim(); if (t.length <= 30) return t; const w = t.slice(0, 30); return w.slice(0, w.lastIndexOf(" ")) + "…"; };
+    tabs.innerHTML = cases.map((c, i) =>
+      `<button type="button" role="tab" class="tryit-tab" id="tt-${i}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(shortLabel(c.diagnosis))}</button>`).join("");
+    const show = (i) => {
+      cur = i;
+      $$(".tryit-tab", tabs).forEach((t, j) => { t.setAttribute("aria-selected", j === i); t.tabIndex = j === i ? 0 : -1; });
+      const c = cases[i];
+      $("#tryit-head").innerHTML = `<h3>${esc(c.diagnosis)}</h3><p>${esc(c.insurer)}, award ${esc(c.id)}, claimed ${c.claimed ? rs(c.claimed) : "amount not stated"}</p>`;
+      $("#tryit-rows").innerHTML = c.rows.map((r) => `<li class="tryit-row">
+          <div class="cut"><b>${rs(r.amount)} cut</b><span>Insurer's reason: ${esc(r.reason)}</span></div>
+          <div class="tryit-col is-hidden" data-col="m"><span class="who">ClaimShield</span><span class="stamp ${vCls(r.m_verdict)}">${esc(vName(r.m_verdict))}</span> <span>${money(r.m_rec)} back</span><span class="why">${esc(r.m_expl)}</span></div>
+          <div class="tryit-col is-hidden" data-col="g"><span class="who">The Ombudsman</span><span class="stamp ${vCls(r.g_verdict)}">${esc(vName(r.g_verdict))}</span> <span>${money(r.g_rec)} back</span><span class="match">${same(r) ? "✓ match" : "✗ miss"}</span></div>
+        </li>`).join("");
+      $("#tryit-run").disabled = false; $("#tryit-gold").disabled = true; $("#tryit-score").textContent = "";
+      if (!still()) gsap.fromTo("#tryit-card", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" });
+    };
+    const reveal = (col) => {
+      const els = $$(`[data-col="${col}"]`, $("#tryit-rows"));
+      els.forEach((e) => e.classList.remove("is-hidden"));
+      if (still()) return Promise.resolve();
+      const tl = gsap.timeline();
+      tl.from(els, { opacity: 0, x: -10, duration: 0.35, stagger: 0.25, ease: "power2.out" })
+        .from(els.map((e) => $(".stamp", e)), { scale: 1.8, rotation: -8, opacity: 0, duration: 0.4, stagger: 0.25, ease: "back.out(2.2)" }, 0.1);
+      return tl.then();
+    };
+    $("#tryit-run").addEventListener("click", () => {
+      $("#tryit-run").disabled = true;
+      reveal("m").then(() => { $("#tryit-gold").disabled = false; $("#tryit-gold").focus(); });
+    });
+    $("#tryit-gold").addEventListener("click", () => {
+      $("#tryit-gold").disabled = true;
+      const c = cases[cur], k = c.rows.filter(same).length;
+      reveal("g").then(() => {
+        const el = $("#tryit-score");
+        el.textContent = `ClaimShield matched the Ombudsman on ${k} of ${c.rows.length} deductions.`;
+        if (!still()) gsap.from(el, { opacity: 0, y: 8, duration: 0.4, ease: "power2.out" });
+      });
+    });
+    tabs.addEventListener("click", (e) => { const b = e.target.closest(".tryit-tab"); if (b) show($$(".tryit-tab", tabs).indexOf(b)); });
+    tabs.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      const n = (cur + (e.key === "ArrowRight" ? 1 : cases.length - 1)) % cases.length;
+      show(n); $$(".tryit-tab", tabs)[n].focus(); e.preventDefault();
+    });
+    show(0);
+  })();
+
   /* ---------- 6. links (filled at release) ---------- */
   $$("[data-link]").forEach((a) => {
     const url = D.links && D.links[a.dataset.link];

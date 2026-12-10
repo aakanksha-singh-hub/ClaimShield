@@ -54,6 +54,42 @@ def prediction(system: str, case_id: str) -> dict | None:
     return None
 
 
+def tryit_cases(n=6):
+    """First n fresh-set awards (in file order, no picking) with 2-4 deductions: the released model's recorded
+    answer and the Ombudsman's decision, for the interactive chapter."""
+    import re
+    rel = __import__("yaml").safe_load((ROOT / "configs/release.yaml").read_text())["release_system"]
+    pf = ROOT / f"results/predictions_{rel}_awards3.jsonl"
+    if not pf.exists():
+        return []
+    preds = {json.loads(l)["case_id"]: json.loads(l)["completion"] for l in pf.open()}
+    out = []
+    for line in (ROOT / "data/awards_third/awards.jsonl").open():
+        c = json.loads(line)
+        deds = c["settlement"]["deductions"]
+        if not 2 <= len(deds) <= 4 or c["case_id"] not in preds:
+            continue
+        m = re.search(r"\{.*\}", preds[c["case_id"]].split("GRIEVANCE:")[0], re.S)
+        try:
+            pj = {d["line_id"]: d for d in json.loads(m.group(0))["deductions"]} if m else {}
+        except (json.JSONDecodeError, KeyError, TypeError):
+            pj = {}
+        gold = {g["line_id"]: g for g in c["gold"]["deductions"]}
+        rows = []
+        for d in deds:
+            p, g = pj.get(d["line_id"], {}), gold[d["line_id"]]
+            rows.append({"id": d["line_id"], "amount": d["amount"], "reason": d["reason"],
+                         "m_verdict": p.get("verdict", "no answer"), "m_rec": p.get("recoverable_amount"),
+                         "m_expl": p.get("explanation", ""), "g_verdict": g["verdict"],
+                         "g_rec": g["recoverable_amount"], "g_expl": g["explanation"]})
+        out.append({"id": c["case_id"], "insurer": c["policy_id"].replace("award:", ""),
+                    "diagnosis": c["bill"]["diagnosis"].split(";")[0], "claimed": c["settlement"]["claimed"],
+                    "rows": rows})
+        if len(out) == n:
+            break
+    return out
+
+
 def main() -> None:
     cases = [json.loads(l) for l in (ROOT / "data/awards/awards.jsonl").open()]
     ledger = []
@@ -146,6 +182,7 @@ def main() -> None:
             d["error_type"] == "award:reasonable_customary"
             for c in cases for d in c["gold"]["deductions"]),
     }
+    data["tryit"] = tryit_cases()
     links = ROOT / "release" / "links.json"  # filled in at release time
     data["links"] = json.loads(links.read_text()) if links.exists() else {}
     OUT.parent.mkdir(exist_ok=True)
