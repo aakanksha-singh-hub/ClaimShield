@@ -1,0 +1,17 @@
+status succeeded
+{
+ "returned": 3000,
+ "matched": 3000,
+ "prompt_kept_new": 2992,
+ "completion_kept_new": 1523,
+ "reasons": {
+  "numbers_changed": 8,
+  "labels_changed": 1477,
+  "ok": 4515
+ },
+ "expl_new": 13643,
+ "expl_kept_gold": 2379,
+ "grievance_new": 1703,
+ "prompt_accept_rate": 0.997,
+ "completion_accept_rate": 0.508
+}

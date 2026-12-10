@@ -1,0 +1,6 @@
+# Which trained model is released as "ClaimShield". Decided on the blind award set (awards2) first,
+# then checked that the synthetic test and Hindi slice do not get worse. See logs/model_choice.md.
+release_system: followup   # followup = run 100984a4 (v2), claimshield = run 0d583bb5 (v1)
+runs:
+  claimshield: 0d583bb5-34af-42fd-9787-33873456291b
+  followup: 100984a4-f12b-4742-8082-deeb60cd1deb

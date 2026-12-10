@@ -1,0 +1,12 @@
+status succeeded
+{
+ "returned": 300,
+ "matched": 300,
+ "prompt_kept_new": 300,
+ "completion_kept_new": 300,
+ "reasons": {
+  "ok": 600
+ },
+ "prompt_accept_rate": 1.0,
+ "completion_accept_rate": 1.0
+}

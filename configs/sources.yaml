@@ -1,0 +1,131 @@
+# Candidate public sources. Human approves this list before 01_collect_sources.py runs.
+# kind: policy | regulation | awards
+# status: auto (script can fetch) | manual (site blocks bots: save from a browser into raw/<file>)
+sources:
+  # ---------------- Policy wordings: Arogya Sanjeevani (standard product) ----------------
+  - id: sbig_as
+    kind: policy
+    insurer: SBI General
+    url: https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf
+    file: policies/sbig_arogya_sanjeevani.pdf
+    status: auto
+  - id: sbig_as_alt
+    kind: policy
+    insurer: SBI General (second document; identify on read)
+    url: https://content.sbigeneral.in/uploads/1de1d19ba23a4a93ad3f874f10b1ee3d.pdf
+    file: policies/sbig_doc2.pdf
+    status: auto
+  - id: abhi_as
+    kind: policy
+    insurer: Aditya Birla Health
+    url: https://www.adityabirlacapital.com/healthinsurance/assets/pdf/new_updated_pdf/Arogya-Sanjeevani-PW_030325.pdf
+    file: policies/abhi_arogya_sanjeevani.pdf
+    status: auto
+  - id: iffco_as
+    kind: policy
+    insurer: IFFCO-Tokio
+    url: https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/policy-wordings-arogya-sanjeevani-policy.pdf
+    file: policies/iffco_arogya_sanjeevani.pdf
+    status: auto
+  - id: bajaj_as
+    kind: policy
+    insurer: Bajaj Allianz
+    url: https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf
+    file: policies/bajaj_arogya_sanjeevani.pdf
+    status: auto
+  - id: usgi_as
+    kind: policy
+    insurer: Universal Sompo
+    url: https://www.universalsompo.com/assets/file/arogya-sanjeevani-insurance/arogya-sanjeevani-policy-wordings.pdf
+    file: policies/usgi_arogya_sanjeevani.pdf
+    status: auto
+  - id: nic_as
+    kind: policy
+    insurer: National Insurance (hosted by Bank of Baroda)
+    url: https://Www.Bankofbaroda.In/-/media/Project/BOB/CountryWebsites/India/pdfs/1-asp-n-policy-wordings-09-10.pdf
+    file: policies/nic_arogya_sanjeevani.pdf
+    status: auto
+  - id: digit_as
+    kind: policy
+    insurer: Go Digit
+    url: https://www.godigit.com/content/dam/godigit/directportal/en/downloads/health/policy-wordings-arogya-sanjeevani-policy-go-digit.pdf
+    file: policies/digit_arogya_sanjeevani.pdf
+    status: manual
+  - id: icici_as
+    kind: policy
+    insurer: ICICI Lombard
+    url: https://www.icicilombard.com/docs/default-source/policy-wordings-product-brochure/arogya-sanjeevani-policy-policy-wordings.pdf
+    file: policies/icici_arogya_sanjeevani.pdf
+    status: manual
+  - id: rs_as
+    kind: policy
+    insurer: Royal Sundaram
+    url: https://royalsundaram.in/assets/arogya-sanjeevani-policy-wording.pdf
+    file: policies/rs_arogya_sanjeevani.pdf
+    status: manual
+  # ---------------- Regulation ----------------
+  - id: irdai_mc_2024
+    kind: regulation
+    title: IRDAI Master Circular on Health Insurance Business (IRDAI/HLT/CIR/PRO/84/5/2024, 29 May 2024) - caalley.com mirror (official irdai.gov.in copy exists; same 17-page v1 text)
+    url: https://mail.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf
+    file: regulation/irdai_master_circular_health_2024.pdf
+    status: auto
+  - id: irdai_2020_prop
+    kind: regulation
+    title: IRDAI/HLT/REG/CIR/151/06/2020 norms on proportionate deductions (compliance-site scan; official copy not found)
+    url: https://compfie.aparajitha.com/wp-content/uploads/2020/06/13062020_FCC_04.pdf
+    file: regulation/irdai_2020_proportionate.pdf
+    status: auto
+  - id: irdai_2020_prop_text
+    kind: regulation
+    title: Same circular, text reproduced by TaxGuru (cross-check only)
+    url: https://taxguru.in/corporate-law/modified-guidelines-product-filing-health-insurance-business-norms-proportionate-deductions.html
+    file: regulation/irdai_2020_proportionate_taxguru.html
+    status: auto
+  # ---------------- Ombudsman awards ----------------
+  # 2021-23 monthly compilations (AwardsMonthwise/...) now return 404 on cioins.co.in;
+  # the script will try Wayback Machine copies. Older GIC mediclaim compilations are live:
+  - id: awards_2015h1
+    kind: awards
+    url: https://www.cioins.co.in/GIC/mediclaim/GENERAL_INSURANCE_MEDICLAIM_APRIL_2015TOSEPT-2015.pdf
+    file: awards/mediclaim_2015_apr_sep.pdf
+    status: auto
+  - id: awards_book18
+    kind: awards
+    url: https://www.cioins.co.in/GIC/mediclaim/Mediclaim-Book18.pdf
+    file: awards/mediclaim_book18.pdf
+    status: auto
+  - id: awards_book17
+    kind: awards
+    url: https://www.cioins.co.in/GIC/mediclaim/Mediclaim-Book17.pdf
+    file: awards/mediclaim_book17.pdf
+    status: auto
+  - id: awards_gen_blr
+    kind: awards
+    url: https://www.cioins.co.in/GIC/mediclaim/Individual%20Medicalim%20-%20Gen.pdf
+    file: awards/individual_mediclaim_gen.pdf
+    status: auto
+  - id: awards_apr2021_wayback
+    kind: awards
+    url: https://www.cioins.co.in/AwardsMonthwise/Apr2021/Health_individual%20April%202021.pdf
+    file: awards/health_individual_apr2021.pdf
+    status: wayback
+  # ---------------- Retail policies with defined 'associate medical expenses' (added 9 Dec) ----------------
+  - id: nia_mediclaim
+    kind: policy
+    insurer: New India Assurance - New India Mediclaim Policy (UIN NIAHLIP23187V052223, insurer site)
+    url: https://www.newindia.co.in/assets/docs/know-more/health/new-india-mediclaim-policy/PolicyClauseNewIndiaMediclaimPolicy(NIAHLIP23187V052223).pdf
+    file: policies/nia_mediclaim_v05.pdf
+    status: auto
+  - id: nia_mediclaim_v08
+    kind: policy
+    insurer: New India Assurance - New India Mediclaim Policy (UIN NIAHLIP25040V082425, broker mirror)
+    url: https://s3.ap-south-1.amazonaws.com/ditto-partners/New_India_Assurance_Mediclaim_Policy_Wording_721acc9b02.pdf
+    file: policies/nia_mediclaim_v08.pdf
+    status: auto
+  - id: oic_mediclaim
+    kind: policy
+    insurer: Oriental Insurance - Mediclaim Insurance Policy (broker mirror)
+    url: https://ditto-partners.s3.ap-south-1.amazonaws.com/Oriental+Insurance/Mediclaim+Insurance+Policy-Policy+Wording.pdf
+    file: policies/oic_mediclaim.pdf
+    status: auto
