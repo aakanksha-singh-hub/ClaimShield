@@ -89,7 +89,7 @@ What this shows, plainly: on exact synthetic labels the fine-tuned 4B goes from 
 - Hugging Face demo Space: https://huggingface.co/spaces/aakanksha0205/claimshield-demo
 - Kaggle model: https://www.kaggle.com/models/aakankshasingh02/claimshield
 - Kaggle dataset: https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits
-- Kaggle notebook: TODO
+- Kaggle notebook: https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases
 - Project repository: https://github.com/aakanksha-singh-hub/ClaimShield
 
 ## Supporting resources
