@@ -1,0 +1,21 @@
+{
+  "cases": 43,
+  "deductions": 91,
+  "verdicts": {
+    "invalid": 39,
+    "valid": 40,
+    "partially_valid": 12
+  },
+  "slices": {
+    "reasonable_customary": 27,
+    "waiting_period": 3,
+    "non_payable": 30,
+    "other": 11,
+    "pre_post_hospitalisation": 4,
+    "copay": 2,
+    "sublimit": 3,
+    "room_cap": 7,
+    "proportionate": 3,
+    "prop_on_diagnostics": 1
+  }
+}
