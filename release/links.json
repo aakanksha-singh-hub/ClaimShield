@@ -1,0 +1,14 @@
+{
+ "hf_model": "https://huggingface.co/aakanksha0205/claimshield-qwen3.5-4b",
+ "hf_dataset": "https://huggingface.co/datasets/aakanksha0205/claimshield-claim-audits",
+ "hf_space": "https://huggingface.co/spaces/aakanksha0205/claimshield-demo",
+ "kaggle_model": "https://www.kaggle.com/models/aakankshasingh02/claimshield",
+ "kaggle_dataset": "https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits",
+ "kaggle_notebook": "",
+ "github": "https://github.com/aakanksha-singh-hub/ClaimShield",
+ "website": "",
+ "video": "",
+ "visualize_train": "https://claimshield-train.adaptionlabs.app",
+ "visualize_tests": "https://claimshield-tests.adaptionlabs.app",
+ "visualize_awards": "https://claimshield-awards.adaptionlabs.app"
+}
