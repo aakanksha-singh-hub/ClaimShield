@@ -1428,7 +1428,7 @@ window.CS_DATA = {
   "kaggle_dataset": "https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits",
   "kaggle_notebook": "",
   "github": "https://github.com/aakanksha-singh-hub/ClaimShield",
-  "website": "",
+  "website": "https://dynamic-sable-2daa3a.netlify.app",
   "video": "",
   "visualize_train": "https://claimshield-train.adaptionlabs.app",
   "visualize_tests": "https://claimshield-tests.adaptionlabs.app",

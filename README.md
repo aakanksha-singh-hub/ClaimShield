@@ -25,6 +25,7 @@ Built for the **Adaptive Intelligence Challenge by Adaption** (HackCulture, Dec 
 | Demo (Hugging Face Space) | [aakanksha0205/claimshield-demo](https://huggingface.co/spaces/aakanksha0205/claimshield-demo) |
 | Model (Kaggle) | [aakankshasingh02/claimshield](https://www.kaggle.com/models/aakankshasingh02/claimshield) |
 | Dataset (Kaggle) | [aakankshasingh02/claimshield-claim-audits](https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits) |
+| Website (interactive walkthrough) | [dynamic-sable-2daa3a.netlify.app](https://dynamic-sable-2daa3a.netlify.app) |
 | Visualize boards | [training data](https://claimshield-train.adaptionlabs.app) · [synthetic tests](https://claimshield-tests.adaptionlabs.app) · [real awards](https://claimshield-awards.adaptionlabs.app) |
 
 ## Results at a glance
