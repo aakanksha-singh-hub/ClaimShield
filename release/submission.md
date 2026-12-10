@@ -93,7 +93,7 @@ What this shows, plainly: on exact synthetic labels the fine-tuned 4B goes from 
 - Project repository: https://github.com/aakanksha-singh-hub/ClaimShield
 
 ## Supporting resources
-- Website (a red-pen audit of a real award; every figure built from the released results): https://dynamic-sable-2daa3a.netlify.app
+- Website (a red-pen audit of a real award; every figure built from the released results): https://claimshield-ai.netlify.app
 - Video: TODO
 - Visualize boards (Adaption web app; screenshots in `release/visualize/`):
   - Training data (coverage by policy, regulatory-note conflicts): https://claimshield-train.adaptionlabs.app

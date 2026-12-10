@@ -26,7 +26,7 @@ Built for the **Adaptive Intelligence Challenge by Adaption** (HackCulture, Dec 
 | Model (Kaggle) | [aakankshasingh02/claimshield](https://www.kaggle.com/models/aakankshasingh02/claimshield) |
 | Dataset (Kaggle) | [aakankshasingh02/claimshield-claim-audits](https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits) |
 | Notebook (Kaggle): loads the model, scores 20 blind awards | [claimshield-audit-20-real-ombudsman-cases](https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases) |
-| Website (interactive walkthrough) | [dynamic-sable-2daa3a.netlify.app](https://dynamic-sable-2daa3a.netlify.app) |
+| Website (interactive walkthrough) | [claimshield-ai.netlify.app](https://claimshield-ai.netlify.app) |
 | Visualize boards | [training data](https://claimshield-train.adaptionlabs.app) · [synthetic tests](https://claimshield-tests.adaptionlabs.app) · [real awards](https://claimshield-awards.adaptionlabs.app) |
 
 ## Results at a glance

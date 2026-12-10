@@ -1428,7 +1428,7 @@ window.CS_DATA = {
   "kaggle_dataset": "https://www.kaggle.com/datasets/aakankshasingh02/claimshield-claim-audits",
   "kaggle_notebook": "https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases",
   "github": "https://github.com/aakanksha-singh-hub/ClaimShield",
-  "website": "https://dynamic-sable-2daa3a.netlify.app",
+  "website": "https://claimshield-ai.netlify.app",
   "video": "",
   "visualize_train": "https://claimshield-train.adaptionlabs.app",
   "visualize_tests": "https://claimshield-tests.adaptionlabs.app",
