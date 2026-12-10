@@ -1,0 +1,13 @@
+# Adaption credit budget (hard rule 8). 1,000 + 250 credits, no top-ups.
+total_credits: 1250
+reserve: 100                      # never spend below this
+stages:                           # caps per stage; a job is refused if it would exceed its stage cap
+  invent_reason_phrases: 40
+  adapt_pilot: 40
+  adapt_main: 220
+  translate_hindi: 120
+  autoscientist_pilot: 150
+  autoscientist_main: 450
+  adapt_followup: 40
+  autoscientist_followup: 130
+  reference_llm: 12                # qwen3.5-397b inference; docs rate 0.55 in / 3.50 out credits per 1M tokens

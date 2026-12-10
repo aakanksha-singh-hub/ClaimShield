@@ -1,0 +1,14 @@
+.env
+raw/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/
+*.tgz
+.DS_Store
+scratch/
+data/adaption/*_raw.jsonl
+data/adaption/*_upload.jsonl
+results/predictions_*_partial*.jsonl
+release/staged_dataset/
