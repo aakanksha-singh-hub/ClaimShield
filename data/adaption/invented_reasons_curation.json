@@ -1,0 +1,139 @@
+{
+ "invent_rows_returned": 139,
+ "curated_kept": 22,
+ "rule": "kept only phrasings consistent with the deduction category; dropped texts with digits/names, truncated or contradictory texts (e.g. 'Prop. ded.: Nil' as a proportionate reason, under-insurance, post-expiry)",
+ "kept": [
+  {
+   "row": 3,
+   "code": "proportionate",
+   "split": "test",
+   "text": "Room rent charged exceeds eligible limit as per policy T&C. Prop. ded. applied on entire hospitalisation bill."
+  },
+  {
+   "row": 5,
+   "code": "proportionate",
+   "split": "train",
+   "text": "Room rent exceeds elig. limit w.r.t. policy category. Prop. ded. applied on room and all associated charges (ICU, surgeon, nursing) as per T&C."
+  },
+  {
+   "row": 27,
+   "code": "proportionate",
+   "split": "test",
+   "text": "Room rent exceeds elig. limit as per policy cap. Prop. ded. applied on all related charges w.r.t. ratio. Excess amt disallowed as per T&C."
+  },
+  {
+   "row": 86,
+   "code": "proportionate",
+   "split": "train",
+   "text": "Deduction applied as actual room rent exceeded the eligible limit per policy schedule. Prop. ded. invoked on entire claim bill as per T&C."
+  },
+  {
+   "row": 102,
+   "code": "proportionate",
+   "split": "test",
+   "text": "Room rent charged exceeds eligible limit as per policy T&C. Prop. ded. applied on all related charges (doctor fees, nursing, etc.) in same ratio."
+  },
+  {
+   "row": 11,
+   "code": "non_payable",
+   "split": "train",
+   "text": "NME ded. towards gloves, masks & reg. chgs. Excl. as consumables/admin expenses per policy T&C."
+  },
+  {
+   "row": 42,
+   "code": "non_payable",
+   "split": "train",
+   "text": "Item classified as toiletry/personal comfort or admin charge; not medically necessary for treatment. Excluded as per T&C. Prop. ded. in full."
+  },
+  {
+   "row": 105,
+   "code": "non_payable",
+   "split": "test",
+   "text": "Svc. tax & attendant meals excl. as NME per Policy T&C. Not admissible. Ded. applied. Settlement basis net admissible amt."
+  },
+  {
+   "row": 106,
+   "code": "non_payable",
+   "split": "train",
+   "text": "Item falls under NME list as per T&C. Classified as personal comfort/convenience or part of hospital overheads. Prop. ded. in full."
+  },
+  {
+   "row": 108,
+   "code": "non_payable",
+   "split": "test",
+   "text": "Prop. ded. not applicable. Item falls under non-payable consumables/NME as per T&C. Disallowed in full."
+  },
+  {
+   "row": 113,
+   "code": "non_payable",
+   "split": "test",
+   "text": "Claim disallowed as item falls under toiletries/personal comfort exp. as per T&C. Not payable."
+  },
+  {
+   "row": 116,
+   "code": "non_payable",
+   "split": "test",
+   "text": "Item classified as NME/personal comfort or admin charge; not payable as per T&C. Prop. ded. in full."
+  },
+  {
+   "row": 120,
+   "code": "non_payable",
+   "split": "test",
+   "text": "BMW, RBS and registration charges not payable as per T&C. Prop. ded. applied for non-medical expenses."
+  },
+  {
+   "row": 21,
+   "code": "waiting_period",
+   "split": "test",
+   "text": "Claim rej. as per waiting period clause in policy T&C. Ailment pre-existed prior to policy inception. Not payable."
+  },
+  {
+   "row": 22,
+   "code": "waiting_period",
+   "split": "test",
+   "text": "Ded. a/c waiting period for spec. disease. Init. excl. period not completed as per Policy Sched. Claim adj. as per T&C."
+  },
+  {
+   "row": 54,
+   "code": "waiting_period",
+   "split": "test",
+   "text": "Claim disallowed as per T&C. Tx falls within mandatory waiting period for pre-existing conditions. No liability admitted."
+  },
+  {
+   "row": 107,
+   "code": "waiting_period",
+   "split": "train",
+   "text": "Exp. disallowed: Condition classified as PED. Mandatory WP not elapsed as per T&C. Liability denied."
+  },
+  {
+   "row": 56,
+   "code": "copay",
+   "split": "train",
+   "text": "Co-pay ded. applied as per Policy Sched. Mandatory member share payable by Insured. Balance admissible settled as per T&C."
+  },
+  {
+   "row": 74,
+   "code": "copay",
+   "split": "train",
+   "text": "Claim assessed as per T&C. Co-pay ded. applied on admissible amt. due to age/zone classification. NME excluded. Net payable released."
+  },
+  {
+   "row": 99,
+   "code": "copay",
+   "split": "train",
+   "text": "Co-pay ded. applied. Mandatory % borne by Insd. as per policy T&C. Claim settled net of co-pay liability."
+  },
+  {
+   "row": 30,
+   "code": "sublimit",
+   "split": "test",
+   "text": "Daycare proc. amt exceeding sub-limit disallowed. Admissible capped as per T&C."
+  },
+  {
+   "row": 72,
+   "code": "sublimit",
+   "split": "train",
+   "text": "Claim exceeds sub-limit as per T&C. Admissibility restricted to specified cap; excess amt not payable."
+  }
+ ]
+}

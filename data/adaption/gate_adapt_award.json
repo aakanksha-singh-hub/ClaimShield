@@ -1,0 +1,16 @@
+{
+ "returned": 1500,
+ "matched": 1500,
+ "prompt_kept_new": 1498,
+ "completion_kept_new": 249,
+ "reasons": {
+  "ok": 1747,
+  "labels_changed": 1251,
+  "numbers_changed": 2
+ },
+ "expl_new": 7642,
+ "expl_kept_gold": 1794,
+ "grievance_new": 480,
+ "prompt_accept_rate": 0.999,
+ "completion_accept_rate": 0.166
+}

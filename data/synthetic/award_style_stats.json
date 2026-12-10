@@ -1,0 +1,88 @@
+{
+ "train": {
+  "cases": 1500,
+  "attempts": 1891,
+  "skipped": {
+   "none": 391
+  },
+  "lumped_cases": 833,
+  "deductions": 9436,
+  "verdicts": {
+   "partially_valid": 936,
+   "invalid": 2736,
+   "valid": 5537,
+   "cannot_determine": 227
+  },
+  "valid_share": 0.587,
+  "mean_bill_lines": 8.2,
+  "error_types": {
+   "waiting_period_misapplied": 61,
+   "non_payable_misclassified": 695,
+   "correct_deduction": 5537,
+   "db_unknown": 227,
+   "arithmetic_error": 413,
+   "prop_on_pharmacy": 507,
+   "prop_on_diagnostics": 221,
+   "prop_on_implants": 66,
+   "prop_on_consumables": 269,
+   "prop_on_icu": 17,
+   "copay_not_applicable": 270,
+   "copay_on_billed_not_admissible": 431,
+   "double_deduction": 223,
+   "prop_without_differential_billing": 269,
+   "wrong_sublimit": 31,
+   "rider_ignored": 199
+  },
+  "policies": {
+   "iffco_as": 138,
+   "bajaj_as": 155,
+   "nia_mediclaim": 720,
+   "abhi_as": 182,
+   "nic_as": 164,
+   "sbig_as": 141
+  }
+ },
+ "val": {
+  "cases": 150,
+  "attempts": 198,
+  "skipped": {
+   "none": 48
+  },
+  "lumped_cases": 83,
+  "deductions": 888,
+  "verdicts": {
+   "valid": 534,
+   "invalid": 251,
+   "partially_valid": 86,
+   "cannot_determine": 17
+  },
+  "valid_share": 0.601,
+  "mean_bill_lines": 8.1,
+  "error_types": {
+   "correct_deduction": 534,
+   "prop_on_pharmacy": 44,
+   "copay_on_billed_not_admissible": 33,
+   "arithmetic_error": 40,
+   "non_payable_misclassified": 68,
+   "prop_on_diagnostics": 23,
+   "prop_on_implants": 5,
+   "prop_on_consumables": 26,
+   "prop_on_icu": 1,
+   "double_deduction": 28,
+   "rider_ignored": 19,
+   "copay_not_applicable": 21,
+   "wrong_sublimit": 6,
+   "prop_without_differential_billing": 16,
+   "waiting_period_misapplied": 7,
+   "db_unknown": 17
+  },
+  "policies": {
+   "abhi_as": 18,
+   "nia_mediclaim": 75,
+   "sbig_as": 18,
+   "bajaj_as": 11,
+   "iffco_as": 13,
+   "nic_as": 15
+  }
+ }
+}

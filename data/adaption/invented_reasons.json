@@ -1,0 +1,53 @@
+{
+ "proportionate": {
+  "train": [
+   "Room rent exceeds elig. limit w.r.t. policy category. Prop. ded. applied on room and all associated charges (ICU, surgeon, nursing) as per T&C.",
+   "Deduction applied as actual room rent exceeded the eligible limit per policy schedule. Prop. ded. invoked on entire claim bill as per T&C."
+  ],
+  "test": [
+   "Room rent charged exceeds eligible limit as per policy T&C. Prop. ded. applied on entire hospitalisation bill.",
+   "Room rent exceeds elig. limit as per policy cap. Prop. ded. applied on all related charges w.r.t. ratio. Excess amt disallowed as per T&C.",
+   "Room rent charged exceeds eligible limit as per policy T&C. Prop. ded. applied on all related charges (doctor fees, nursing, etc.) in same ratio."
+  ]
+ },
+ "non_payable": {
+  "train": [
+   "NME ded. towards gloves, masks & reg. chgs. Excl. as consumables/admin expenses per policy T&C.",
+   "Item classified as toiletry/personal comfort or admin charge; not medically necessary for treatment. Excluded as per T&C. Prop. ded. in full.",
+   "Item falls under NME list as per T&C. Classified as personal comfort/convenience or part of hospital overheads. Prop. ded. in full."
+  ],
+  "test": [
+   "Svc. tax & attendant meals excl. as NME per Policy T&C. Not admissible. Ded. applied. Settlement basis net admissible amt.",
+   "Prop. ded. not applicable. Item falls under non-payable consumables/NME as per T&C. Disallowed in full.",
+   "Claim disallowed as item falls under toiletries/personal comfort exp. as per T&C. Not payable.",
+   "Item classified as NME/personal comfort or admin charge; not payable as per T&C. Prop. ded. in full.",
+   "BMW, RBS and registration charges not payable as per T&C. Prop. ded. applied for non-medical expenses."
+  ]
+ },
+ "waiting_period": {
+  "train": [
+   "Exp. disallowed: Condition classified as PED. Mandatory WP not elapsed as per T&C. Liability denied."
+  ],
+  "test": [
+   "Claim rej. as per waiting period clause in policy T&C. Ailment pre-existed prior to policy inception. Not payable.",
+   "Ded. a/c waiting period for spec. disease. Init. excl. period not completed as per Policy Sched. Claim adj. as per T&C.",
+   "Claim disallowed as per T&C. Tx falls within mandatory waiting period for pre-existing conditions. No liability admitted."
+  ]
+ },
+ "copay": {
+  "train": [
+   "Co-pay ded. applied as per Policy Sched. Mandatory member share payable by Insured. Balance admissible settled as per T&C.",
+   "Claim assessed as per T&C. Co-pay ded. applied on admissible amt. due to age/zone classification. NME excluded. Net payable released.",
+   "Co-pay ded. applied. Mandatory % borne by Insd. as per policy T&C. Claim settled net of co-pay liability."
+  ],
+  "test": []
+ },
+ "sublimit": {
+  "train": [
+   "Claim exceeds sub-limit as per T&C. Admissibility restricted to specified cap; excess amt not payable."
+  ],
+  "test": [
+   "Daycare proc. amt exceeding sub-limit disallowed. Admissible capped as per T&C."
+  ]
+ }
+}
