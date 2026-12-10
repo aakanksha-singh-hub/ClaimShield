@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimShield: audit each deduction on a health-insurance settlement</title>
+<style>
+  :root { --ink:#1c1f24; --muted:#5b6270; --line:#d9dce1; --paper:#ffffff; --tint:#f5f6f8;
+          --ok:#1f7a3a; --bad:#b3261e; --part:#b45f06; --unk:#6d6d6d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--paper); }
+  main { max-width:1180px; margin:0 auto; padding:28px 20px 60px; }
+  h1 { font-size:1.7rem; margin:0 0 6px; }
+  .lede { color:var(--muted); max-width:78ch; margin:0 0 14px; }
+  .warn { border-left:4px solid var(--ink); background:var(--tint); padding:10px 14px; font-weight:600; max-width:90ch; }
+  label { display:block; font-weight:600; margin:22px 0 6px; }
+  select { width:100%; font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  .grid { display:grid; grid-template-columns:5fr 6fr; gap:20px; margin-top:18px; }
+  @media (max-width:860px){ .grid { grid-template-columns:1fr; } }
+  pre { white-space:pre-wrap; word-break:break-word; background:var(--tint); border:1px solid var(--line); border-radius:6px;
+        padding:12px; font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; max-height:640px; overflow:auto; margin:0; }
+  h2 { font-size:1.05rem; margin:0 0 8px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; background:var(--tint); }
+  td.num { white-space:nowrap; }
+  .expl td { color:var(--muted); font-size:13px; padding-top:0; }
+  .v-valid { color:var(--ok); font-weight:600; } .v-invalid { color:var(--bad); font-weight:600; }
+  .v-partially_valid { color:var(--part); font-weight:600; } .v-cannot_determine { color:var(--unk); font-weight:600; }
+  .total { margin:12px 0 4px; font-weight:600; }
+  .score { color:var(--muted); font-size:14px; }
+  .letter { white-space:pre-wrap; background:var(--tint); border:1px solid var(--line); border-radius:6px; padding:12px; font-size:14px; }
+  details { margin-top:14px; } summary { cursor:pointer; color:var(--muted); }
+  footer { margin-top:36px; color:var(--muted); font-size:14px; max-width:90ch; }
+  :focus-visible { outline:3px solid #2b6cb0; outline-offset:2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ClaimShield</h1>
+  <p class="lede">A 4B open model (Qwen3.5-4B fine-tuned with AutoScientist by Adaption, on data built with Adaptive Data by
+  Adaption) that audits each deduction on an Indian health-insurance settlement: valid or not, the policy clause, the
+  rupees recoverable, and a short grievance letter. This page shows the released model's recorded answers next to the
+  correct answer: the Insurance Ombudsman's decision for real awards, the rule engine for synthetic cases.</p>
+  <p class="warn">Explainer and draft-writer, not legal or financial advice. Verify with your policy document, insurer,
+  or the Insurance Ombudsman.</p>
+
+  <label for="pick">Case</label>
+  <select id="pick"></select>
+
+  <div class="grid">
+    <section>
+      <h2>Case given to the model</h2>
+      <pre id="prompt"></pre>
+    </section>
+    <section>
+      <h2>ClaimShield's audit</h2>
+      <div id="audit"></div>
+      <h2 style="margin-top:18px">Draft grievance letter</h2>
+      <div class="letter" id="letter"></div>
+      <details><summary>Raw model output</summary><pre id="raw"></pre></details>
+    </section>
+  </div>
+
+  <footer>Real awards are much harder than synthetic cases: many turn on "reasonable and customary" judgments that no
+  policy clause settles, and the model is often wrong on them. Every case here is shown, right or wrong. Awards are
+  pseudonymised. Answers were recorded with greedy decoding during evaluation; per-row predictions and the scorer are in
+  the model and dataset repositories.</footer>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rs = (x) => (x === null || x === undefined || isNaN(+x)) ? "-" : "Rs " + Math.round(+x).toLocaleString("en-IN");
+function parse(text) {
+  const m = String(text || "").split("GRIEVANCE:")[0].match(/\{[\s\S]*\}/);
+  try { return m ? JSON.parse(m[0]) : null; } catch { return null; }
+}
+const ok = (g, d) => g && g.verdict === d.verdict && Math.abs((+g.recoverable_amount || 0) - (+d.recoverable_amount || 0)) <= 1;
+function render(ex) {
+  $("#prompt").textContent = ex.prompt.split("\n\nOUTPUT")[0];
+  $("#raw").textContent = ex.recorded;
+  const parts = String(ex.recorded).split("GRIEVANCE:");
+  $("#letter").textContent = parts.length > 1 ? parts[1].trim() : "(no letter)";
+  const j = parse(ex.recorded);
+  if (!j || !Array.isArray(j.deductions)) { $("#audit").innerHTML = "<p><b>No valid JSON audit in the answer.</b></p>"; return; }
+  const gold = Object.fromEntries((ex.gold || []).map((g) => [g.line_id, g]));
+  let right = 0;
+  const rows = j.deductions.map((d) => {
+    const g = gold[d.line_id], good = ok(g, d); if (good) right++;
+    return `<tr><td>${esc(d.line_id)}</td><td class="num">${rs(d.amount_deducted)}</td>
+      <td class="v-${esc(d.verdict)}">${esc(String(d.verdict).replace("_", " "))}</td><td class="num">${rs(d.recoverable_amount)}</td>
+      <td>${esc(d.citation)}</td><td>${g ? (good ? "✅ " : "❌ ") + esc(g.verdict.replace("_", " ")) + ", " + rs(g.recoverable_amount) : "-"}</td></tr>
+      <tr class="expl"><td></td><td colspan="5">${esc(d.explanation)}</td></tr>`;
+  }).join("");
+  $("#audit").innerHTML = `<table><thead><tr><th>Line</th><th>Deducted</th><th>Verdict</th><th>Recoverable</th><th>Clause</th>
+    <th>${esc(ex.gold_source)}</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="total">Total recoverable: ClaimShield ${rs(j.total_recoverable)}; ${esc(ex.gold_source)} ${rs(ex.gold_total)}</p>
+    <p class="score">${right} of ${(ex.gold || []).length} deductions fully right (verdict and rupees within Rs 1).</p>`;
+}
+fetch("examples.json").then((r) => r.json()).then((EX) => {
+  const sel = $("#pick");
+  sel.innerHTML = EX.map((e, i) => `<option value="${i}">${esc(e.label)}</option>`).join("");
+  const allRight = (e) => { const j = parse(e.recorded); const g = Object.fromEntries(e.gold.map((x) => [x.line_id, x]));
+    return j && Array.isArray(j.deductions) && j.deductions.length === e.gold.length && j.deductions.every((d) => ok(g[d.line_id], d)); };
+  const first = Math.max(0, EX.findIndex((e) => e.label.startsWith("Real award (fresh set)") && e.gold.length > 1 && e.gold_total > 0 && allRight(e)));
+  sel.value = first; render(EX[first]);
+  sel.addEventListener("change", () => render(EX[+sel.value]));
+});
+</script>
+</body>
+</html>
