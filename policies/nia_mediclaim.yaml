@@ -1,0 +1,154 @@
+# The New India Assurance Co. - New India Mediclaim Policy (UIN NIAHLIP25040V082425)
+# Source: https://s3.ap-south-1.amazonaws.com/ditto-partners/New_India_Assurance_Mediclaim_Policy_Wording_721acc9b02.pdf (accessed 2026-12-09). Parameters + short excerpts only.
+# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+policy_id: nia_mediclaim
+insurer: The New India Assurance Co.
+product: New India Mediclaim Policy
+uin: NIAHLIP25040V082425
+source_url: https://s3.ap-south-1.amazonaws.com/ditto-partners/New_India_Assurance_Mediclaim_Policy_Wording_721acc9b02.pdf
+accessed: '2026-12-09'
+room_cap_type: pct_si
+room_cap_value: 0.01
+room_cap_max: null
+room_cap_clause:
+  id: cl. 3.1(a)
+  excerpt: Nursing (Including Injection / Drugs and Intra venous fluid administration expenses), not exceeding 1%
+    of the Sum Insured per day
+  confidence: verified
+icu_cap_type: pct_si
+icu_cap_value: 0.02
+icu_cap_max: null
+icu_cap_clause:
+  id: cl. 3.1(b)
+  excerpt: Monitor and Pulse Oxymeter expenses not exceeding 2% of the Sum Insured per day
+  confidence: verified
+proportionate_deduction: true
+prop_clause:
+  id: cl. 3.2
+  excerpt: Proportionate Deduction is applicable on the Associate Medical Expenses, if the Insured Person opts for
+    a higher Room than his eligible category
+  confidence: verified
+associate_medical_expenses:
+- doctor
+- surgeon
+- anaesthesia
+- ot
+- procedure
+ame_clause:
+  id: cl. 2.48
+  excerpt: Professional fees of Surgeon, Anaesthetist, Consultant, Specialist; Anaesthesia, Operating Theatre Charges
+    and Procedure Charges
+  confidence: verified
+prop_excluded:
+- pharmacy
+- consumables
+- implants
+- diagnostics
+- ppe
+prop_on_icu_per_wording: false
+prop_needs_differential_billing: stated
+db_clause:
+  id: cl. 3.2
+  excerpt: shall also not be applied in respect of Hospitals which do not follow differential billing
+  confidence: verified
+copay:
+  pct: 0.2
+  trigger: zone_mismatch
+  exempt_accident: true
+  exempt_sublimit: true
+  clause:
+    id: cl. 5.29-5.30
+    excerpt: Co-Pay shall also not be applicable for Illness or Treatments having sub-limit
+    confidence: verified
+sublimits:
+- name: cataract
+  applies_to: cataract
+  cap_type: pct_si
+  cap_value: 0.2
+  fixed_max: 50000
+  per: eye
+  clause:
+    id: cl. 3.3
+    excerpt: shall not exceed 20% of the Sum Insured subject to a maximum of Rs. 50,000
+    confidence: verified
+waiting_periods:
+- name: initial_30_days
+  days: 30
+  applies_to: []
+  accident_exempt: true
+  clause:
+    id: cl. 4.3 (Excl03)
+    excerpt: within 30 days from the first policy commencement date shall be excluded except claims arising due
+      to an accident
+    confidence: verified
+- name: pre_existing_disease
+  days: 1080
+  months: 36
+  applies_to:
+  - ped
+  accident_exempt: false
+  clause:
+    id: cl. 4.1 (Excl01)
+    excerpt: excluded until the expiry of 36 months of continuous coverage
+    confidence: verified
+- name: specified_90_days
+  days: 90
+  applies_to:
+  - diabetes
+  - hypertension
+  - cardiac
+  accident_exempt: true
+  clause:
+    id: cl. 4.2(i) (Excl02)
+    excerpt: Diabetes Mellitus 2. Hypertension 3. Cardiac Conditions
+    confidence: verified
+- name: specified_24_months
+  days: 730
+  months: 24
+  applies_to:
+  - cataract
+  - hernia
+  - piles_fistula
+  - calculi
+  - benign_ent
+  accident_exempt: true
+  clause:
+    id: cl. 4.2(ii) (Excl02)
+    excerpt: Cataract and age-related eye ailments; Hernia of all types; Piles, Fissures and Fistula in anus; Stones
+      in Urinary system; Benign ear, nose, throat disorders
+    confidence: verified
+- name: specified_36_months
+  days: 1080
+  months: 36
+  applies_to:
+  - joint_replacement
+  accident_exempt: true
+  clause:
+    id: cl. 4.2(iii) (Excl02)
+    excerpt: Joint Replacement due to Degenerative Condition
+    confidence: verified
+non_payable_list_ref:
+  id: cl. 5.27, Annexure-II List I
+  excerpt: List-I of Annexure-II
+  confidence: verified
+subsumed_list_ref:
+  id: cl. 5.27, Annexure-II Lists II-IV
+  excerpt: List-II, List-III and List-IV of Annexure-II
+  confidence: verified
+riders:
+  no_proportionate_deduction:
+    id: cl. 3.13 (Optional Cover I)
+    excerpt: Clause 3.2 stands deleted for the members covered in the Policy as stated in the Schedule
+    confidence: verified
+regulatory_conflicts: []
+notes: 'Post-2020 wording: defines associate medical expenses, excludes pharmacy/consumables, implants/devices,
+  diagnostics, and hospitals without differential billing. Co-pay applies only when a Zone 2 insured is treated
+  in Zone 1 (20%), not for accident hospitalisation or sub-limited treatments.'
+verification_checklist:
+  uin_matches_pdf_cover: false
+  room_and_icu_caps_match: false
+  proportionate_clause_and_ame_match: false
+  copay_rule_matches: false
+  sublimits_match: false
+  waiting_periods_match: false
+  clause_ids_match_numbering: false

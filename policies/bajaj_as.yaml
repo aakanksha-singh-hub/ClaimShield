@@ -1,0 +1,137 @@
+# Bajaj General Insurance (formerly Bajaj Allianz) - group - Arogya Sanjeevani Policy (UIN BAJHLIP21606V022021)
+# Source: https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf (accessed 2026-12-09). Parameters + short excerpts only.
+# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+policy_id: bajaj_as
+insurer: Bajaj General Insurance (formerly Bajaj Allianz) - group
+product: Arogya Sanjeevani Policy
+uin: BAJHLIP21606V022021
+source_url: https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf
+accessed: '2026-12-09'
+room_cap_type: pct_si
+room_cap_value: 0.02
+room_cap_max: 5000
+room_cap_clause:
+  id: cl. 4.1(i)
+  excerpt: Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital/Nursing Home up to 2%
+  confidence: verified
+icu_cap_type: pct_si
+icu_cap_value: 0.05
+icu_cap_max: 10000
+icu_cap_clause:
+  id: cl. 4.1(ii)
+  excerpt: Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5%
+  confidence: verified
+proportionate_deduction: true
+prop_clause:
+  id: cl. 4.1 Note 2
+  excerpt: with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate
+    per day bears to the actual rate per day
+  confidence: verified
+associate_medical_expenses:
+- doctor
+- surgeon
+- anaesthesia
+- ot
+- procedure
+- consumables
+- implants
+- diagnostics
+- ppe
+prop_excluded:
+- pharmacy
+prop_on_icu_per_wording: true
+prop_needs_differential_billing: not_stated
+copay:
+  pct: 0.05
+  trigger: always
+  exempt_accident: false
+  exempt_sublimit: false
+  clause:
+    id: cl. 9.3
+    excerpt: shall be subject to a Copayment of 5% applicable to claim
+    confidence: verified
+sublimits:
+- name: cataract
+  applies_to: cataract
+  cap_type: pct_si
+  cap_value: 0.25
+  fixed_max: 40000
+  per: eye
+  clause:
+    id: cl. 4.3
+    excerpt: Cataract, subject to a limit of 25% of Sum Insured
+    confidence: verified
+waiting_periods:
+- name: initial_30_days
+  days: 30
+  applies_to: []
+  accident_exempt: true
+  clause:
+    id: Excl03 (First 30 days waiting period)
+    excerpt: within 30 days from the first policy commencement date shall be excluded except claims arising due
+      to an accident
+    confidence: verified
+- name: pre_existing_disease
+  days: 1080
+  months: 36
+  applies_to:
+  - ped
+  accident_exempt: false
+  clause:
+    id: Excl01 (Pre-Existing Diseases)
+    excerpt: excluded until the expiry of 36 months
+    confidence: verified
+- name: specified_24_months
+  days: 730
+  months: 24
+  applies_to:
+  - cataract
+  - hernia
+  - piles_fistula
+  - calculi
+  - benign_ent
+  accident_exempt: true
+  clause:
+    id: Excl02 (Specific waiting period, 24 months list)
+    excerpt: Cataract and age; Hernia of all types; Piles, Fissures; Calculi in urinary system, Gall Bladder and
+      Bile duct; Benign ENT disorder
+    confidence: verified
+- name: specified_36_months
+  days: 1080
+  months: 36
+  applies_to:
+  - joint_replacement
+  accident_exempt: true
+  clause:
+    id: Excl02 (Specific waiting period, 36 months list)
+    excerpt: Treatment for joint replacement unless arising from accident
+    confidence: verified
+non_payable_list_ref:
+  id: cl. 4.7, Annexure-A List I
+  excerpt: List I
+  confidence: verified
+subsumed_list_ref:
+  id: cl. 4.7, Annexure-A Lists II-IV
+  excerpt: subsumed into room charges
+  confidence: verified
+riders: {}
+regulatory_conflicts:
+- Proportionate deduction (Note 2 to the Hospitalization clause) applies to all expenses except medicines, i.e.
+  also to consumables, implants/devices and diagnostics; IRDAI/HLT/REG/CIR/151/06/2020 para 4 says these may not
+  be part of 'associate medical expenses'.
+- Note 2 makes ICU/ICCU rates above the limit a trigger for proportionate deduction; the 2020 circular para 7 says
+  proportionate deduction may not be applied for ICU charges.
+- Wording does not define 'associate medical expenses' (para 3) nor exclude hospitals without differential billing
+  (para 6).
+notes: Standard product wording (pre-2020 proportionate clause). ICU-line proportionate deductions under this wording
+  are ambiguous ('all other expenses'), so the generator never places an ICU line in a case with room-rent excess
+  for this policy. Group version, UIN V02 2020-21 - filed after the June 2020 circular yet still carries the pre-2020
+  Note 2.
+verification_checklist:
+  uin_matches_pdf_cover: false
+  room_and_icu_caps_match: false
+  proportionate_clause_and_ame_match: false
+  copay_rule_matches: false
+  sublimits_match: false
+  waiting_periods_match: false
+  clause_ids_match_numbering: false

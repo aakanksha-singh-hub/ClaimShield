@@ -1,0 +1,132 @@
+# The Oriental Insurance Co. - Mediclaim Insurance Policy (Individual) (UIN OICHLIP446V032021)
+# Source: https://ditto-partners.s3.ap-south-1.amazonaws.com/Oriental+Insurance/Mediclaim+Insurance+Policy-Policy+Wording.pdf (accessed 2026-12-09). Parameters + short excerpts only.
+# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+policy_id: oic_mediclaim
+insurer: The Oriental Insurance Co.
+product: Mediclaim Insurance Policy (Individual)
+uin: OICHLIP446V032021
+source_url: https://ditto-partners.s3.ap-south-1.amazonaws.com/Oriental+Insurance/Mediclaim+Insurance+Policy-Policy+Wording.pdf
+accessed: '2026-12-09'
+room_cap_type: pct_si
+room_cap_value: 0.01
+room_cap_max: null
+room_cap_clause:
+  id: Sec. 1.A(a)
+  excerpt: Room, Boarding and Nursing Expenses as provided by Not exceeding 1 % of the Sum Insured per day
+  confidence: verified
+icu_cap_type: pct_si
+icu_cap_value: 0.02
+icu_cap_max: null
+icu_cap_clause:
+  id: Sec. 1.A(b)
+  excerpt: Intensive Care Unit (ICU) expenses as provided by the Not exceeding 2% of the Sum Insured per day
+  confidence: verified
+proportionate_deduction: true
+prop_clause:
+  id: 'Conditions: Proportionate Clause'
+  excerpt: shall bear a rateable proportion of the total & specified Associated Medical Expenses
+  confidence: verified
+associate_medical_expenses:
+- doctor
+- surgeon
+- anaesthesia
+- ot
+- procedure
+ame_clause:
+  id: 'Conditions: Associated Medical Expenses'
+  excerpt: Doctor's fees / Consultant fees/RMO fees
+  confidence: verified
+prop_excluded:
+- pharmacy
+- consumables
+- implants
+- diagnostics
+- ppe
+prop_on_icu_per_wording: false
+prop_needs_differential_billing: not_stated
+copay:
+  pct: null
+  trigger: opted
+  exempt_accident: false
+  exempt_sublimit: false
+  clause:
+    id: Voluntary Co-payment (Optional) ii
+    excerpt: the insured shall bear 10% / 20% (as opted by him) of each and every admissible claim
+    confidence: verified
+sublimits: []
+waiting_periods:
+- name: initial_30_days
+  days: 30
+  applies_to: []
+  accident_exempt: true
+  clause:
+    id: cl. 4.3 (Excl03)
+    excerpt: 30 day waiting period
+    confidence: verified
+- name: pre_existing_disease
+  days: 1440
+  months: 48
+  applies_to:
+  - ped
+  accident_exempt: false
+  clause:
+    id: Excl01 (Pre-existing Diseases)
+    excerpt: excluded until the expiry of 48 months of continuous coverage
+    confidence: verified
+- name: specified_90_days
+  days: 90
+  applies_to:
+  - diabetes
+  - hypertension
+  accident_exempt: true
+  clause:
+    id: Excl02 (f) xvii-xviii
+    excerpt: Hypertension. 90 days
+    confidence: verified
+- name: specified_1_year
+  days: 365
+  applies_to:
+  - benign_ent
+  accident_exempt: true
+  clause:
+    id: Excl02 (f) i
+    excerpt: Benign ENT disorders and surgeries
+    confidence: verified
+- name: specified_2_years
+  days: 730
+  applies_to:
+  - cataract
+  - hernia
+  - piles_fistula
+  - calculi
+  accident_exempt: true
+  clause:
+    id: Excl02 (f) iii, vii, x, xi, xiii, xiv
+    excerpt: Surgery of hernia. 2 years
+    confidence: verified
+non_payable_list_ref:
+  id: Annexure I List I
+  excerpt: List I- Items for which coverage is not available in the policy
+  confidence: verified
+subsumed_list_ref:
+  id: Annexure I Lists II-IV
+  excerpt: List II- Items that are to be subsumed into Room Charges
+  confidence: verified
+riders: {}
+regulatory_conflicts:
+- Hospitalisation benefit table note (Sec. 1.A) makes 'all related expenses (c and d), except for medicine / pharmacy
+  bills and body implants' follow the entitled room category, i.e. includes diagnostics and consumables, while the
+  Proportionate Clause excludes consumables and diagnostics - internal inconsistency; engine follows the specific
+  Proportionate Clause.
+- Proportionate Clause does not exclude hospitals without differential billing (2020 circular para 6).
+notes: Retail mediclaim with an explicit associated-medical-expenses list (incl. nursing/injection charges, which
+  ClaimShield bills inside the room line). No cataract sub-limit in this wording. Calculi maps to 'Surgery of gallbladder
+  and bile duct' / 'genito-urinary system' (2 years).
+verification_checklist:
+  uin_matches_pdf_cover: false
+  room_and_icu_caps_match: false
+  proportionate_clause_and_ame_match: false
+  copay_rule_matches: false
+  sublimits_match: false
+  waiting_periods_match: false
+  clause_ids_match_numbering: false
