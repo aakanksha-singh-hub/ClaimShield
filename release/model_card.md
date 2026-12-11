@@ -11,6 +11,8 @@ pipeline_tag: text-generation
 
 > Explainer and draft-writer, not legal or financial advice. Verify with your policy document, insurer, or the Insurance Ombudsman.
 
+**Links:** [Model](https://huggingface.co/aakanksha0205/claimshield-qwen3.5-4b) · [Dataset](https://huggingface.co/datasets/aakanksha0205/claimshield-claim-audits) · [Demo Space](https://huggingface.co/spaces/aakanksha0205/claimshield-demo) · [Website](https://claimshield-ai.netlify.app) · [Kaggle notebook](https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases) · [Code](https://github.com/aakanksha-singh-hub/ClaimShield)
+
 ClaimShield takes the relevant **policy terms**, the **hospital bill** and the insurer's **deduction sheet**. For
 **every deduction** it outputs:
 

@@ -9,6 +9,8 @@ size_categories: [1K<n<10K]
 
 > Explainer and draft-writer, not legal or financial advice. Verify with your policy document, insurer, or the Insurance Ombudsman.
 
+**Links:** [Model](https://huggingface.co/aakanksha0205/claimshield-qwen3.5-4b) · [Dataset](https://huggingface.co/datasets/aakanksha0205/claimshield-claim-audits) · [Demo Space](https://huggingface.co/spaces/aakanksha0205/claimshield-demo) · [Website](https://claimshield-ai.netlify.app) · [Kaggle notebook](https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases) · [Code](https://github.com/aakanksha-singh-hub/ClaimShield)
+
 To our knowledge this is the first open dataset of **Indian health-insurance claim-deduction audits**. Each case has three inputs:
 the relevant policy terms (from a real public policy wording), a hospital bill, and the insurer's deduction sheet.
 The target is a per-deduction audit with an exact verdict, clause citation, recoverable rupees and a grievance

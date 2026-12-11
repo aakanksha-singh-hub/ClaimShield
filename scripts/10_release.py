@@ -19,6 +19,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 REL = ROOT / "release"
+LINKS = '\n**Links:** [Model](https://huggingface.co/aakanksha0205/claimshield-qwen3.5-4b) · [Dataset](https://huggingface.co/datasets/aakanksha0205/claimshield-claim-audits) · [Demo Space](https://huggingface.co/spaces/aakanksha0205/claimshield-demo) · [Website](https://claimshield-ai.netlify.app) · [Kaggle notebook](https://www.kaggle.com/code/aakankshasingh02/claimshield-audit-20-real-ombudsman-cases) · [Code](https://github.com/aakanksha-singh-hub/ClaimShield)\n'
 DISCLAIMER = ("Explainer and draft-writer, not legal or financial advice. Verify with your policy document, insurer, "
               "or the Insurance Ombudsman.")
 HF_MODEL, HF_DATA = "claimshield-qwen3.5-4b", "claimshield-claim-audits"
@@ -271,6 +272,7 @@ pipeline_tag: text-generation
 # ClaimShield: Qwen3.5-4B fine-tuned to audit Indian health-insurance claim deductions
 
 > {DISCLAIMER}
+{LINKS}
 
 ClaimShield takes the relevant **policy terms**, the **hospital bill** and the insurer's **deduction sheet**. For
 **every deduction** it outputs:
@@ -338,6 +340,7 @@ size_categories: [1K<n<10K]
 # ClaimShield claim-deduction audits
 
 > {DISCLAIMER}
+{LINKS}
 
 To our knowledge this is the first open dataset of **Indian health-insurance claim-deduction audits**. Each case has three inputs:
 the relevant policy terms (from a real public policy wording), a hospital bill, and the insurer's deduction sheet.
