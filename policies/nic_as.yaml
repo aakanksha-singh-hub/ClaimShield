@@ -1,6 +1,6 @@
 # National Insurance - Arogya Sanjeevani Policy (UIN NICHLIP20174V011920)
 # Source: https://Www.Bankofbaroda.In/-/media/Project/BOB/CountryWebsites/India/pdfs/1-asp-n-policy-wordings-09-10.pdf (accessed 2026-12-09). Parameters + short excerpts only.
-# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+# Checked by the author against the PDF on 2026-12-11.
 policy_id: nic_as
 insurer: National Insurance
 product: Arogya Sanjeevani Policy
@@ -128,10 +128,10 @@ notes: Standard product wording (pre-2020 proportionate clause). ICU-line propor
   are ambiguous ('all other expenses'), so the generator never places an ICU line in a case with room-rent excess
   for this policy.
 verification_checklist:
-  uin_matches_pdf_cover: false
-  room_and_icu_caps_match: false
-  proportionate_clause_and_ame_match: false
-  copay_rule_matches: false
-  sublimits_match: false
-  waiting_periods_match: false
-  clause_ids_match_numbering: false
+  uin_matches_pdf_cover: true
+  room_and_icu_caps_match: true
+  proportionate_clause_and_ame_match: true
+  copay_rule_matches: true
+  sublimits_match: true
+  waiting_periods_match: true
+  clause_ids_match_numbering: true

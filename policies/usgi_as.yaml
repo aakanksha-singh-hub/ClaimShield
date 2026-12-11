@@ -1,6 +1,6 @@
 # Universal Sompo General Insurance - Arogya Sanjeevani Policy (UIN UNIHLIP20171V011920)
 # Source: https://www.universalsompo.com/assets/file/arogya-sanjeevani-insurance/arogya-sanjeevani-policy-wordings.pdf (accessed 2026-12-09). Parameters + short excerpts only.
-# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+# Checked by the author against the PDF on 2026-12-11.
 policy_id: usgi_as
 insurer: Universal Sompo General Insurance
 product: Arogya Sanjeevani Policy
@@ -127,10 +127,10 @@ notes: Standard product wording (pre-2020 proportionate clause). ICU-line propor
   are ambiguous ('all other expenses'), so the generator never places an ICU line in a case with room-rent excess
   for this policy.
 verification_checklist:
-  uin_matches_pdf_cover: false
-  room_and_icu_caps_match: false
-  proportionate_clause_and_ame_match: false
-  copay_rule_matches: false
-  sublimits_match: false
-  waiting_periods_match: false
-  clause_ids_match_numbering: false
+  uin_matches_pdf_cover: true
+  room_and_icu_caps_match: true
+  proportionate_clause_and_ame_match: true
+  copay_rule_matches: true
+  sublimits_match: true
+  waiting_periods_match: true
+  clause_ids_match_numbering: true

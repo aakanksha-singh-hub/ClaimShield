@@ -1,6 +1,6 @@
 # The Oriental Insurance Co. - Mediclaim Insurance Policy (Individual) (UIN OICHLIP446V032021)
 # Source: https://ditto-partners.s3.ap-south-1.amazonaws.com/Oriental+Insurance/Mediclaim+Insurance+Policy-Policy+Wording.pdf (accessed 2026-12-09). Parameters + short excerpts only.
-# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+# Checked by the author against the PDF on 2026-12-11.
 policy_id: oic_mediclaim
 insurer: The Oriental Insurance Co.
 product: Mediclaim Insurance Policy (Individual)
@@ -123,10 +123,10 @@ notes: Retail mediclaim with an explicit associated-medical-expenses list (incl.
   ClaimShield bills inside the room line). No cataract sub-limit in this wording. Calculi maps to 'Surgery of gallbladder
   and bile duct' / 'genito-urinary system' (2 years).
 verification_checklist:
-  uin_matches_pdf_cover: false
-  room_and_icu_caps_match: false
-  proportionate_clause_and_ame_match: false
-  copay_rule_matches: false
-  sublimits_match: false
-  waiting_periods_match: false
-  clause_ids_match_numbering: false
+  uin_matches_pdf_cover: true
+  room_and_icu_caps_match: true
+  proportionate_clause_and_ame_match: true
+  copay_rule_matches: true
+  sublimits_match: true
+  waiting_periods_match: true
+  clause_ids_match_numbering: true

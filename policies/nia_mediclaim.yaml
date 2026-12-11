@@ -1,6 +1,6 @@
 # The New India Assurance Co. - New India Mediclaim Policy (UIN NIAHLIP25040V082425)
 # Source: https://s3.ap-south-1.amazonaws.com/ditto-partners/New_India_Assurance_Mediclaim_Policy_Wording_721acc9b02.pdf (accessed 2026-12-09). Parameters + short excerpts only.
-# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+# Checked by the author against the PDF on 2026-12-11.
 policy_id: nia_mediclaim
 insurer: The New India Assurance Co.
 product: New India Mediclaim Policy
@@ -145,10 +145,10 @@ notes: 'Post-2020 wording: defines associate medical expenses, excludes pharmacy
   diagnostics, and hospitals without differential billing. Co-pay applies only when a Zone 2 insured is treated
   in Zone 1 (20%), not for accident hospitalisation or sub-limited treatments.'
 verification_checklist:
-  uin_matches_pdf_cover: false
-  room_and_icu_caps_match: false
-  proportionate_clause_and_ame_match: false
-  copay_rule_matches: false
-  sublimits_match: false
-  waiting_periods_match: false
-  clause_ids_match_numbering: false
+  uin_matches_pdf_cover: true
+  room_and_icu_caps_match: true
+  proportionate_clause_and_ame_match: true
+  copay_rule_matches: true
+  sublimits_match: true
+  waiting_periods_match: true
+  clause_ids_match_numbering: true

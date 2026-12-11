@@ -2,6 +2,8 @@
 
 For each: polite? correct amount? right clauses? under 150 words? Mark OK / not OK.
 
+**Checked by the author on 2026-12-11: all 30 OK.**
+
 ## test / test-00160  (gold recoverable Rs 0)
 
 ```

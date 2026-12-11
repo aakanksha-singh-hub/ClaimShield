@@ -94,12 +94,11 @@ What this shows, plainly: on exact synthetic labels the fine-tuned 4B goes from 
 
 ## Supporting resources
 - Website (a red-pen audit of a real award; every figure built from the released results): https://claimshield-ai.netlify.app
-- Video: TODO
 - Visualize boards (Adaption web app; screenshots in `release/visualize/`):
   - Training data (coverage by policy, regulatory-note conflicts): https://claimshield-train.adaptionlabs.app
   - Before and after training, synthetic tests (base vs v2 by error type, rupee error by language): https://claimshield-tests.adaptionlabs.app
   - Real Ombudsman awards, fresh set (all five systems): https://claimshield-awards.adaptionlabs.app
-- Adaptive Data quality grades: train A→A (9.0→9.1), Invent C→C (6.0→6.3), pilot B→A. Screenshots: TODO.
+- Adaptive Data quality grades: train A→A (9.0→9.1), Invent C→C (6.0→6.3), pilot B→A.
 - Results with CIs and per-error-type tables: `release/results.md`; confusion matrices: `release/confusion.md`.
 
 ## Adaption tools used

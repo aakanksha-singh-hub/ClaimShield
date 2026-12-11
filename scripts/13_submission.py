@@ -187,12 +187,11 @@ v2's training data, so v2's number is optimistic):
 
 ## Supporting resources
 - Website (a red-pen audit of a real award; every figure built from the released results): {L('website')}
-- Video: {L('video')}
-- Visualize boards (Adaption web app; screenshots in `release/visualize/`):
+{('- Video: ' + links['video'] + chr(10)) if links.get('video') else ''}- Visualize boards (Adaption web app; screenshots in `release/visualize/`):
   - Training data (coverage by policy, regulatory-note conflicts): {L('visualize_train')}
   - Before and after training, synthetic tests (base vs v2 by error type, rupee error by language): {L('visualize_tests')}
   - Real Ombudsman awards, fresh set (all five systems): {L('visualize_awards')}
-- Adaptive Data quality grades: train A→A (9.0→9.1), Invent C→C (6.0→6.3), pilot B→A. Screenshots: TODO.
+- Adaptive Data quality grades: train A→A (9.0→9.1), Invent C→C (6.0→6.3), pilot B→A.
 - Results with CIs and per-error-type tables: `release/results.md`; confusion matrices: `release/confusion.md`.
 
 ## Adaption tools used

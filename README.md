@@ -57,7 +57,7 @@ Full tables with confidence intervals: [`release/results.md`](release/results.md
 
 1. **Real policy wordings → machine-grounded parameters.** 8 public wordings from 8 insurers (`policies/*.yaml`). Each
    one records verbatim clause excerpts, and a grounding check matches every excerpt against the PDF text
-   (93/93 excerpts pass). Each YAML also carries a checklist for the human to tick against the PDF; that sign-off is pending. We release parameters and short excerpts only, never full wordings.
+   (93/93 excerpts pass). Each YAML also carries a checklist that the author ticked against the PDF. We release parameters and short excerpts only, never full wordings.
 2. **Deterministic rule engine → exact labels** (`src/claimshield/rules.py`, 20 hand-computed unit tests). It
    covers:
    - room and ICU caps, and proportionate deduction restricted to the policy's own definition;

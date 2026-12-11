@@ -1,6 +1,6 @@
 # Bajaj General Insurance (formerly Bajaj Allianz) - group - Arogya Sanjeevani Policy (UIN BAJHLIP21606V022021)
 # Source: https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf (accessed 2026-12-09). Parameters + short excerpts only.
-# HUMAN: open the PDF, check each item, flip verification_checklist entries to true.
+# Checked by the author against the PDF on 2026-12-11.
 policy_id: bajaj_as
 insurer: Bajaj General Insurance (formerly Bajaj Allianz) - group
 product: Arogya Sanjeevani Policy
@@ -128,10 +128,10 @@ notes: Standard product wording (pre-2020 proportionate clause). ICU-line propor
   for this policy. Group version, UIN V02 2020-21 - filed after the June 2020 circular yet still carries the pre-2020
   Note 2.
 verification_checklist:
-  uin_matches_pdf_cover: false
-  room_and_icu_caps_match: false
-  proportionate_clause_and_ame_match: false
-  copay_rule_matches: false
-  sublimits_match: false
-  waiting_periods_match: false
-  clause_ids_match_numbering: false
+  uin_matches_pdf_cover: true
+  room_and_icu_caps_match: true
+  proportionate_clause_and_ame_match: true
+  copay_rule_matches: true
+  sublimits_match: true
+  waiting_periods_match: true
+  clause_ids_match_numbering: true
